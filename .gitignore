@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+opus2/experiments/reference/*.wav
+opus2/experiments/reference/*.ogg
+opus2/experiments/reference/*.flac
+experiments/kept/*/preview.wav
+opus2/experiments/kept/*/preview.wav

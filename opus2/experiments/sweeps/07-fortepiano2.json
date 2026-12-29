@@ -1,0 +1,109 @@
+{
+ "score": "src/scores/allegro.py",
+ "segment": [
+  0,
+  14.5
+ ],
+ "show": [
+  "keyboard",
+  "plucked",
+  "synth",
+  "organ",
+  "classical",
+  "electronic"
+ ],
+ "variants": {
+  "damper+soft": [
+   [
+    "if (k > length) fade *= .9996;",
+    "if (k > length) fade *= .9999;"
+   ],
+   [
+    "contact = n / (3 + 9 * amp * row[0]);",
+    "contact = n / (2 + 5 * amp * row[0]);"
+   ]
+  ],
+  "damper+soft+knock": [
+   [
+    "if (k > length) fade *= .9996;",
+    "if (k > length) fade *= .9999;"
+   ],
+   [
+    "contact = n / (3 + 9 * amp * row[0]);",
+    "contact = n / (2 + 5 * amp * row[0]);"
+   ],
+   [
+    "      let before = 0, apIn = 0, apOut = 0, fade = 1;",
+    "      let before = 0, apIn = 0, apOut = 0, fade = 1, knock = 1, thump = 0;"
+   ],
+   [
+    "        const out = x * fade * amp * row[2], w = start + k & WRAP;",
+    "        knock *= .996; thump += (noise() * knock - thump) * .15;\n        const out = (x * fade + thump * .5) * amp * row[2], w = start + k & WRAP;"
+   ]
+  ],
+  "damper+soft+noise": [
+   [
+    "if (k > length) fade *= .9996;",
+    "if (k > length) fade *= .9999;"
+   ],
+   [
+    "contact = n / (3 + 9 * amp * row[0]);",
+    "contact = n / (2 + 5 * amp * row[0]);"
+   ],
+   [
+    "- 2 * contact / PI / n + .08 * noise();",
+    "- 2 * contact / PI / n + .15 * noise();"
+   ]
+  ],
+  "damper+soft+knock+noise": [
+   [
+    "if (k > length) fade *= .9996;",
+    "if (k > length) fade *= .9999;"
+   ],
+   [
+    "contact = n / (3 + 9 * amp * row[0]);",
+    "contact = n / (2 + 5 * amp * row[0]);"
+   ],
+   [
+    "- 2 * contact / PI / n + .08 * noise();",
+    "- 2 * contact / PI / n + .15 * noise();"
+   ],
+   [
+    "      let before = 0, apIn = 0, apOut = 0, fade = 1;",
+    "      let before = 0, apIn = 0, apOut = 0, fade = 1, knock = 1, thump = 0;"
+   ],
+   [
+    "        const out = x * fade * amp * row[2], w = start + k & WRAP;",
+    "        knock *= .996; thump += (noise() * knock - thump) * .15;\n        const out = (x * fade + thump * .5) * amp * row[2], w = start + k & WRAP;"
+   ]
+  ],
+  "slower-damper+soft": [
+   [
+    "if (k > length) fade *= .9996;",
+    "if (k > length) fade *= .99995;"
+   ],
+   [
+    "contact = n / (3 + 9 * amp * row[0]);",
+    "contact = n / (2 + 5 * amp * row[0]);"
+   ]
+  ],
+  "damper+medium-soft+knock": [
+   [
+    "if (k > length) fade *= .9996;",
+    "if (k > length) fade *= .9999;"
+   ],
+   [
+    "contact = n / (3 + 9 * amp * row[0]);",
+    "contact = n / (2.5 + 7 * amp * row[0]);"
+   ],
+   [
+    "      let before = 0, apIn = 0, apOut = 0, fade = 1;",
+    "      let before = 0, apIn = 0, apOut = 0, fade = 1, knock = 1, thump = 0;"
+   ],
+   [
+    "        const out = x * fade * amp * row[2], w = start + k & WRAP;",
+    "        knock *= .996; thump += (noise() * knock - thump) * .15;\n        const out = (x * fade + thump * .5) * amp * row[2], w = start + k & WRAP;"
+   ]
+  ]
+ }
+}

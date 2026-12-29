@@ -1,0 +1,78 @@
+{
+ "score": "src/scores/proto_classical.py",
+ "segment": [
+  14.5,
+  29.5
+ ],
+ "show": [
+  "strings",
+  "classical",
+  "woodwind",
+  "keyboard",
+  "organ",
+  "synth",
+  "electronic"
+ ],
+ "variants": {
+  "darker": [
+   [
+    "  [1, 4, .004, .004, 1500, 1800, .02, .1, .35, 1300, 4, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances",
+    "  [1, 4, .004, .004, 1500, 1800, .02, .1, .18, 1000, 3, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances"
+   ]
+  ],
+  "darker-no-hill": [
+   [
+    "  [1, 4, .004, .004, 1500, 1800, .02, .1, .35, 1300, 4, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances",
+    "  [1, 4, .004, .004, 1500, 1800, .02, .1, .18, 1000, 3, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -3], // 2 string section: low-pass + three body resonances"
+   ]
+  ],
+  "six-players": [
+   [
+    "  [1, 4, .004, .004, 1500, 1800, .02, .1, .35, 1300, 4, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances",
+    "  [1, 6, .004, .004, 1500, 1800, .02, .07, .35, 1300, 4, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances"
+   ]
+  ],
+  "more-scatter": [
+   [
+    "  [1, 4, .004, .004, 1500, 1800, .02, .1, .35, 1300, 4, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances",
+    "  [1, 4, .007, .004, 1500, 1800, .02, .1, .35, 1300, 4, .6, 290, 0, -.5, 480, 0, -.45, 2800, 0, -.6], // 2 string section: low-pass + three body resonances"
+   ]
+  ],
+  "bass-in-quarters": [
+   [
+    "score:(\"vcB\", \"strings\", 0, 0, 3, 8, 7),",
+    "(\"vcB\", \"strings\", 8, 3, 3, 8, 7),"
+   ],
+   [
+    "score:(\"cbB\", \"strings\", 0, 0, 2, 6, 7),",
+    "(\"cbB\", \"strings\", 8, 3, 2, 6, 7),"
+   ]
+  ],
+  "no-keyboard-chords": [
+   [
+    "score:(\"fp1\", \"fortepiano\", 5, 3, 4, 5, 5),",
+    "(\"fp1\", \"fortepiano\", 5, 3, 4, 0, 5),"
+   ],
+   [
+    "score:(\"fp2\", \"fortepiano\", 6, 3, 4, 5, 5),",
+    "(\"fp2\", \"fortepiano\", 6, 3, 4, 0, 5),"
+   ],
+   [
+    "score:(\"fp3\", \"fortepiano\", 7, 3, 4, 5, 5),",
+    "(\"fp3\", \"fortepiano\", 7, 3, 4, 0, 5),"
+   ]
+  ],
+  "no-flute": [
+   [
+    "score:(\"flM\", \"flute\", 1, 0, 4, 7, 6),",
+    "(\"flM\", \"flute\", 1, 0, 4, 0, 6),"
+   ]
+  ],
+  "wetter-hall": [
+   [
+    "dryL += wetL * .16; dryR += wetR * .16;",
+    "dryL += wetL * .3; dryR += wetR * .3;"
+   ]
+  ]
+ }
+}

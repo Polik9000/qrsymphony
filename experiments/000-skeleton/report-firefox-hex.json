@@ -1,0 +1,58 @@
+{
+  "boot": "hex",
+  "js_bytes": 341,
+  "deflate_bytes": 255,
+  "digits": 614,
+  "url_bytes": 798,
+  "head_bytes": 184,
+  "qr": {
+    "version": 16,
+    "format": {
+      "ecc": "M",
+      "mask": 2,
+      "bch_ok": true,
+      "version": 16,
+      "modules": 81
+    },
+    "segments": [
+      [
+        4,
+        184
+      ],
+      [
+        1,
+        614
+      ]
+    ],
+    "zxing_match": true,
+    "zxing_ec": "M",
+    "zxing_extra": "{'DataMask': 2, 'UEC': 1.0, 'Version': '16', 'ECLevel': 'M'}",
+    "opencv_match": true
+  },
+  "browser": {
+    "version": "155.0",
+    "probe": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:155.0) Gecko/20100101 Firefox/155.0",
+      "secure": false,
+      "origin": "null",
+      "proto": "data:",
+      "fromHex": "function",
+      "worklet": "undefined",
+      "formats": {
+        "deflate-raw": true,
+        "deflate": true,
+        "gzip": true,
+        "brotli": true,
+        "zstd": false
+      }
+    },
+    "button": "PLAY",
+    "started_before_click": 0,
+    "state": "running",
+    "sampleRate": 48000,
+    "currentTime_advance": 0.72,
+    "peak": 0.29969367384910583,
+    "errors": [],
+    "requests": []
+  }
+}

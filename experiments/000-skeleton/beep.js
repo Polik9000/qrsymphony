@@ -1,0 +1,1 @@
+document.body.innerHTML='<button id=p style=font-size:9vw>PLAY</button>';onclick=_=>{A=new AudioContext({sampleRate:48e3});b=A.createBuffer(2,96e3,48e3);for(c=0;c<2;c++)for(d=b.getChannelData(c),i=0;i<96e3;i++)d[i]=Math.sin(i*.0576)*.3*Math.exp(-i/3e4);s=A.createBufferSource();s.buffer=b;s.connect(A.destination);s.start();window.started=1}

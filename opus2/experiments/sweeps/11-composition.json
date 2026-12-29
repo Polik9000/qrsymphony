@@ -1,0 +1,76 @@
+{
+ "score": "src/scores/allegro.py",
+ "show": [
+  "keyboard",
+  "woodwind",
+  "strings",
+  "organ",
+  "synth",
+  "classical",
+  "electronic"
+ ],
+ "variants": {
+  "recap-descant": [
+   [
+    "score:    \" e'2 c'4 a4 | a2 r2 | r1 | d'2 b4 g4 | g2 r2 |\",",
+    "    \" e'2 c'4 a4 | a2 r2 | r1 | d'2 b4 g4 | g2 r2 | r1 | r1 | r1 | r1 | r1 |\"\n    \" b''2 d'''2 | c'''4 b''4 a''2 | b''2. d'''4 | a''2 f#''2 | b''2 d'''2 | c'''4 b''4 a''2 | b''4 c'''4 g''4 f#''4 | g''2 r2 |\","
+   ],
+   [
+    "score:    (\"vcX\", \"strings\", 2, 0, 3, 8, 6),         # cellos: second line",
+    "    (\"vcX\", \"strings\", 2, 0, 3, 8, 6),         # cellos: second line\n    (\"flX\", \"flute\", 2, 0, 3, 6, 8),           # flute: second line"
+   ],
+   [
+    "score:    (4, \"fpM fpA v2S vaS\", 4, 5, 0),                       # 43 recapitulation",
+    "    (4, \"fpM fpA v2S vaS flX\", 4, 5, 0),                   # 43 recapitulation"
+   ],
+   [
+    "score:    (4, \"fpM fpA v2S vaS pzB\", 5, 6, 1),",
+    "    (4, \"fpM fpA v2S vaS pzB flX\", 5, 6, 1),"
+   ]
+  ],
+  "ending": [
+   [
+    "score:    \" g1 | KC g1/7 | KG g1/64 | d1/7 | g4 g g g | g4 r4 g,4 r4 |\",",
+    "    \" g1 | KC g1/7 | KG g1/64 | d1/7 | g4 g g g | g4 r4 d4 r4 | g,2. r4 |\","
+   ],
+   [
+    "score:    \" d''2 b'4 g'4 | f''2 d''4 b'4 | e''2 c''4 e''4 | d''4 c''8 b' a'4 f#'4 | g'4 b'4 d''4 g''4 | g''4 r4 g'4 r4 |\",",
+    "    \" d''2 b'4 g'4 | f''2 d''4 b'4 | e''2 c''4 e''4 | d''4 c''8 b' a'4 f#'4 | g'4 b'4 d''4 g''4 | g''4 r4 d''4 r4 | g'2. r4 |\","
+   ],
+   [
+    "score:    (2, \"fpM \" + TUTTI, 8, 9, 6),",
+    "    (2, \"fpM \" + TUTTI, 8, 9, 4),\n    (1, \"fpM vnM flM v2S vaS vcB cbB\", 9, 9, 3),"
+   ]
+  ],
+  "both": [
+   [
+    "score:    \" e'2 c'4 a4 | a2 r2 | r1 | d'2 b4 g4 | g2 r2 |\",",
+    "    \" e'2 c'4 a4 | a2 r2 | r1 | d'2 b4 g4 | g2 r2 | r1 | r1 | r1 | r1 | r1 |\"\n    \" b''2 d'''2 | c'''4 b''4 a''2 | b''2. d'''4 | a''2 f#''2 | b''2 d'''2 | c'''4 b''4 a''2 | b''4 c'''4 g''4 f#''4 | g''2 r2 |\","
+   ],
+   [
+    "score:    (\"vcX\", \"strings\", 2, 0, 3, 8, 6),         # cellos: second line",
+    "    (\"vcX\", \"strings\", 2, 0, 3, 8, 6),         # cellos: second line\n    (\"flX\", \"flute\", 2, 0, 3, 6, 8),           # flute: second line"
+   ],
+   [
+    "score:    (4, \"fpM fpA v2S vaS\", 4, 5, 0),                       # 43 recapitulation",
+    "    (4, \"fpM fpA v2S vaS flX\", 4, 5, 0),                   # 43 recapitulation"
+   ],
+   [
+    "score:    (4, \"fpM fpA v2S vaS pzB\", 5, 6, 1),",
+    "    (4, \"fpM fpA v2S vaS pzB flX\", 5, 6, 1),"
+   ],
+   [
+    "score:    \" g1 | KC g1/7 | KG g1/64 | d1/7 | g4 g g g | g4 r4 g,4 r4 |\",",
+    "    \" g1 | KC g1/7 | KG g1/64 | d1/7 | g4 g g g | g4 r4 d4 r4 | g,2. r4 |\","
+   ],
+   [
+    "score:    \" d''2 b'4 g'4 | f''2 d''4 b'4 | e''2 c''4 e''4 | d''4 c''8 b' a'4 f#'4 | g'4 b'4 d''4 g''4 | g''4 r4 g'4 r4 |\",",
+    "    \" d''2 b'4 g'4 | f''2 d''4 b'4 | e''2 c''4 e''4 | d''4 c''8 b' a'4 f#'4 | g'4 b'4 d''4 g''4 | g''4 r4 d''4 r4 | g'2. r4 |\","
+   ],
+   [
+    "score:    (2, \"fpM \" + TUTTI, 8, 9, 6),",
+    "    (2, \"fpM \" + TUTTI, 8, 9, 4),\n    (1, \"fpM vnM flM v2S vaS vcB cbB\", 9, 9, 3),"
+   ]
+  ]
+ }
+}

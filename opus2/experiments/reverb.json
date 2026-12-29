@@ -1,0 +1,28 @@
+[
+ {
+  "design": "Opus 2 hall: 15-60 ms lines, feedback .9, damping .35",
+  "delay_lines_samples": [
+   733,
+   1019,
+   1361,
+   1657,
+   1973,
+   2281,
+   2609,
+   2887
+  ],
+  "feedback": 0.9,
+  "damping": 0.35,
+  "RT60_s": 2.15,
+  "RT60_250Hz": 2.48,
+  "RT60_1kHz": 1.91,
+  "RT60_4kHz": 0.77,
+  "RT60_8kHz": 0.4,
+  "echo_density_50ms": 0.12,
+  "echo_density_150ms": 0.66,
+  "echo_density_400ms": 0.87,
+  "response_ripple_dB": 6.3,
+  "LR_correlation": 0.15,
+  "first_echo_ms": 15.3
+ }
+]

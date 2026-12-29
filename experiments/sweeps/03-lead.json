@@ -1,0 +1,15 @@
+{
+  "base": "src/song.js",
+  "variants": {
+    "saws-dark-quiet": [["min(.9, .13 + f * 30)", "min(.9, .07 + f * 14)"], ["lead * (.07 + .05 * bright)", "lead * (.045 + .035 * bright)"]],
+    "saws-quiet-6dB": [["lead * (.07 + .05 * bright)", "lead * (.035 + .025 * bright)"]],
+    "fm-mellow": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.5 * (sin(TAU * lp1 + 1.3 * sin(TAU * lp1)) + sin(TAU * lp2 + 1.3 * sin(TAU * lp2)));"]],
+    "fm-mellow-quiet": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.5 * (sin(TAU * lp1 + 1.3 * sin(TAU * lp1)) + sin(TAU * lp2 + 1.3 * sin(TAU * lp2)));"], ["lead * (.07 + .05 * bright)", "lead * (.045 + .035 * bright)"]],
+    "sine": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2.2 * sin(TAU * lp1) + .4 * sin(TAU * 2 * lp2);"]],
+    "pulse": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.2 * (saw(lp1, f) - saw((lp1 + .5) % 1, f) + saw(lp2, f) - saw((lp2 + .5) % 1, f));"]],
+    "pulse-dark": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.2 * (saw(lp1, f) - saw((lp1 + .5) % 1, f) + saw(lp2, f) - saw((lp2 + .5) % 1, f));"], ["min(.9, .13 + f * 30)", "min(.9, .07 + f * 14)"]],
+    "one-saw-dark": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2 * saw(lp1, f) + sin(TAU * lp2);"], ["min(.9, .13 + f * 30)", "min(.9, .07 + f * 14)"]],
+    "triangle": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2.4 * (2 * Math.abs(2 * lp1 - 1) - 1) + 1.2 * (2 * Math.abs(2 * lp2 - 1) - 1);"]],
+    "saws-more-fx": [["echoL[e] = tone * .5 + bellL * .1", "echoL[e] = tone * .5 + lead * .05 * duck + bellL * .1"], ["lead * (.07 + .05 * bright)", "lead * (.04 + .03 * bright)"]]
+  }
+}

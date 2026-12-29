@@ -1,0 +1,128 @@
+{
+ "built": "2026-11-13T05:57:35",
+ "source_bytes": 18062,
+ "engine_only_deflate_bytes": 2170,
+ "score_cost_deflate_bytes": 517,
+ "engine_bytes": 15573,
+ "score_bytes": 7435,
+ "minified_bytes": 4652,
+ "deflate_bytes": 2687,
+ "digits": 6471,
+ "bootstrap": "loop",
+ "head_bytes": 217,
+ "url_bytes": 6688,
+ "url_sha256": "f4a2dad8b274b98e1735862270132fd449db61f42fa9c5625902a3f4a2cad7e5",
+ "payload_budget_bytes": 2724,
+ "minifier": {
+  "source_bytes": 18314,
+  "chain_bytes": 4652,
+  "chosen": "chain"
+ },
+ "budget": {
+  "bits_needed_v40": 23344,
+  "url_bytes": 6688,
+  "L": {
+   "capacity_bits": 23648,
+   "fits": true,
+   "used_pct": 98.71,
+   "spare_bits": 304,
+   "min_version": 40
+  },
+  "M": {
+   "capacity_bits": 18672,
+   "fits": false,
+   "used_pct": 125.02,
+   "spare_bits": -4672,
+   "min_version": null
+  },
+  "Q": {
+   "capacity_bits": 13328,
+   "fits": false,
+   "used_pct": 175.15,
+   "spare_bits": -10016,
+   "min_version": null
+  },
+  "H": {
+   "capacity_bits": 10208,
+   "fits": false,
+   "used_pct": 228.68,
+   "spare_bits": -13136,
+   "min_version": null
+  }
+ },
+ "qr": {
+  "version": 40,
+  "modules": 177,
+  "ecc": "L",
+  "mask": 2,
+  "format_info_from_matrix": {
+   "ecc": "L",
+   "mask": 2,
+   "bch_ok": true,
+   "version": 40,
+   "modules": 177
+  },
+  "segments": [
+   {
+    "mode": "byte",
+    "characters": 217,
+    "data_bits": 1736,
+    "header_bits": 20
+   },
+   {
+    "mode": "numeric",
+    "characters": 6471,
+    "data_bits": 21570,
+    "header_bits": 18
+   }
+  ],
+  "bits_used": 23344,
+  "capacity_bits": 23648,
+  "capacity_codewords": 2956,
+  "used_pct": 98.71,
+  "spare_bits": 304,
+  "url_bytes": 6688,
+  "png": {
+   "pixels": 1480,
+   "scale_px_per_module": 8,
+   "quiet_zone_modules": 4
+  },
+  "structured_append": false,
+  "eci": false
+ },
+ "prototypes": {
+  "classical": {
+   "kept": "002-proto-A-classical",
+   "sha256": "0420c7d6ebb9888244ba687e11d6d49b69c7dc72e8c1a02466454ac81c6a75cb"
+  },
+  "vocal": {
+   "kept": "003-proto-B-vocal",
+   "sha256": "184834b8466e0cd9854b27279c799f3f1cc9a6c029d23f4c685087fa069b0405"
+  }
+ },
+ "render": {
+  "rate": 48000,
+  "contextRate": 48000,
+  "frames": 6619136,
+  "duration": 137.8987,
+  "chunks": 101,
+  "maxGapFrames": 0,
+  "overlaps": 0,
+  "peak": 0.73997,
+  "replay": {
+   "scheduledAgain": 101,
+   "contexts": 2,
+   "states": [
+    "closed",
+    "running"
+   ]
+  },
+  "ui": {
+   "before": "<button style=\"position:fixed;inset:0;width:100%;background:#211;color:#fec;font:9vw serif\">\u25b6 PLAY",
+   "playing": "<button style=\"position:fixed;inset:0;width:100%;background:#211;color:#fec;font:9vw serif\">\u25a0 STOP",
+   "ended": "<button style=\"position:fixed;inset:0;width:100%;background:#211;color:#fec;font:9vw serif\">\u25b6 PLAY"
+  },
+  "title": "Allegro in G",
+  "realtimeFactor": 8.5
+ }
+}

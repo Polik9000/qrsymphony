@@ -1,0 +1,78 @@
+{
+ "file": "preview.wav",
+ "sample_rate": 48000,
+ "channels": 2,
+ "frames": 2097152,
+ "duration_s": 43.691,
+ "peak_dbfs": [
+  -3.05,
+  -3.38
+ ],
+ "true_peak_dbtp": -3.05,
+ "full_scale_samples": 0,
+ "rms_dbfs": -18.17,
+ "crest_factor_db": 15.12,
+ "lufs_integrated": -14.76,
+ "lufs_short_term_max": -11.77,
+ "loudness_range_approx_lu": 9.9,
+ "dc_offset": [
+  -2e-06,
+  0.000124
+ ],
+ "leading_silence_ms": 0,
+ "trailing_silence_ms": 2730,
+ "last_50ms_peak_dbfs": -240.0,
+ "first_sample_abs": 0.0,
+ "longest_internal_gap_ms": 640,
+ "longest_internal_gap_at_s": 13.91,
+ "stereo_correlation": 0.528,
+ "side_to_mid_db": -5.05,
+ "mono_folddown_lu": -1.25,
+ "bass_below_120hz_correlation": 0.432,
+ "max_sample_jump": 0.2199,
+ "jumps_over_0p25": 0,
+ "jumps_over_0p5": 0,
+ "band_energy_pct": {
+  "sub_20_60": 0.25,
+  "bass_60_250": 8.04,
+  "lowmid_250_500": 45.32,
+  "mid_500_2k": 44.49,
+  "highmid_2k_6k": 1.88,
+  "high_6k_12k": 0.02,
+  "air_12k_20k": 0.0
+ },
+ "spectral_centroid_hz": 616.2,
+ "spectral_tilt_db_per_octave": -3.22,
+ "small_speaker_loss_lu": -0.25,
+ "energy_above_16k_pct": 0.003,
+ "chroma_pct": {
+  "C": 9.6,
+  "C#": 4.4,
+  "D": 14.9,
+  "D#": 5.9,
+  "E": 6.6,
+  "F": 6.3,
+  "F#": 9.0,
+  "G": 12.3,
+  "G#": 3.2,
+  "A": 9.2,
+  "A#": 4.3,
+  "B": 14.4
+ },
+ "key_estimates": [
+  {
+   "key": "G major",
+   "r": 0.843
+  },
+  {
+   "key": "B minor",
+   "r": 0.778
+  },
+  {
+   "key": "D major",
+   "r": 0.704
+  }
+ ],
+ "tempo_estimate_bpm": 133.9,
+ "beat_periodicity": 0.723
+}

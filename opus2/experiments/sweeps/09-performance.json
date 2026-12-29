@@ -1,0 +1,61 @@
+{
+ "score": "src/scores/allegro.py",
+ "show": [
+  "keyboard",
+  "strings",
+  "organ",
+  "synth",
+  "classical",
+  "electronic"
+ ],
+ "variants": {
+  "more-human-timing": [
+   [
+    "const begin = pos + 200 * noise() + 300 | 0;",
+    "const begin = pos + 600 * noise() + 700 | 0;"
+   ]
+  ],
+  "no-human-timing": [
+   [
+    "const begin = pos + 200 * noise() + 300 | 0;",
+    "const begin = pos + 300 | 0;"
+   ]
+  ],
+  "stronger-accents": [
+   [
+    "* (t % 16 ? t % 4 ? .88 : 1 : 1.12);",
+    "* (t % 16 ? t % 4 ? .8 : 1 : 1.2);"
+   ]
+  ],
+  "no-accents": [
+   [
+    "* (t % 16 ? t % 4 ? .88 : 1 : 1.12);",
+    "* 1;"
+   ]
+  ],
+  "longer-staccato": [
+   [
+    "samples / trill * (flags & 2 ? .5 : .97),",
+    "samples / trill * (flags & 2 ? .7 : .97),"
+   ]
+  ],
+  "more-legato": [
+   [
+    "samples / trill * (flags & 2 ? .5 : .97),",
+    "samples / trill * (flags & 2 ? .5 : 1.08),"
+   ]
+  ],
+  "tempo-126": [
+   [
+    "score:TEMPO = 132",
+    "TEMPO = 126"
+   ]
+  ],
+  "tempo-138": [
+   [
+    "score:TEMPO = 132",
+    "TEMPO = 138"
+   ]
+  ]
+ }
+}

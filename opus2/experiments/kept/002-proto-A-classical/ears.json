@@ -1,0 +1,96 @@
+{
+ "top": [
+  [
+   "Music",
+   0.826
+  ],
+  [
+   "Video game music",
+   0.155
+  ],
+  [
+   "Theme music",
+   0.147
+  ],
+  [
+   "Keyboard (musical)",
+   0.137
+  ],
+  [
+   "Background music",
+   0.114
+  ],
+  [
+   "Piano",
+   0.111
+  ],
+  [
+   "Musical instrument",
+   0.107
+  ],
+  [
+   "Soundtrack music",
+   0.083
+  ],
+  [
+   "Organ",
+   0.08
+  ],
+  [
+   "Electric piano",
+   0.069
+  ],
+  [
+   "Synthesizer",
+   0.046
+  ],
+  [
+   "Funny music",
+   0.042
+  ]
+ ],
+ "families": {
+  "singing": {
+   "score": 0.0,
+   "label": "Opera"
+  },
+  "synthetic_singing": {
+   "score": 0.0,
+   "label": "Synthetic singing"
+  },
+  "synth": {
+   "score": 0.046,
+   "label": "Synthesizer"
+  },
+  "classical": {
+   "score": 0.013,
+   "label": "Classical music"
+  },
+  "keyboard": {
+   "score": 0.137,
+   "label": "Keyboard (musical)"
+  },
+  "plucked": {
+   "score": 0.001,
+   "label": "Pizzicato"
+  },
+  "strings": {
+   "score": 0.006,
+   "label": "Violin, fiddle"
+  },
+  "woodwind": {
+   "score": 0.003,
+   "label": "Clarinet"
+  },
+  "organ": {
+   "score": 0.08,
+   "label": "Organ"
+  },
+  "electronic": {
+   "score": 0.155,
+   "label": "Video game music"
+  }
+ },
+ "music": 0.826,
+ "speech": 0.002
+}

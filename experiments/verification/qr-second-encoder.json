@@ -1,0 +1,25 @@
+{
+ "library": "segno 1.6.6",
+ "segments": [
+  [
+   "byte",
+   217
+  ],
+  [
+   "numeric",
+   6351
+  ]
+ ],
+ "version": 40,
+ "error": "L",
+ "mask": 7,
+ "modules": 177,
+ "identical_module_matrix_to_final_png": true,
+ "differing_modules": 0,
+ "decodes_to_url": true,
+ "segno_own_choice_version_mask": [
+  40,
+  1
+ ],
+ "segno_own_choice_decodes_to_url": true
+}

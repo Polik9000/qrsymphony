@@ -1,0 +1,401 @@
+{
+ "prototypes": {
+  "classical": {
+   "kept": "002-proto-A-classical",
+   "seconds": 43.691,
+   "minified_bytes": 5676,
+   "deflate_bytes": 3189,
+   "v40L_used_pct": 115.76,
+   "PQ": 8.056,
+   "CE": 7.197,
+   "lufs": -14.76,
+   "top_labels": [
+    [
+     "Video game music",
+     0.155
+    ],
+    [
+     "Theme music",
+     0.147
+    ],
+    [
+     "Keyboard (musical)",
+     0.137
+    ],
+    [
+     "Background music",
+     0.114
+    ],
+    [
+     "Piano",
+     0.111
+    ],
+    [
+     "Musical instrument",
+     0.107
+    ]
+   ],
+   "families": {
+    "singing": 0.0,
+    "synthetic_singing": 0.0,
+    "synth": 0.046,
+    "classical": 0.013,
+    "keyboard": 0.137,
+    "plucked": 0.001,
+    "strings": 0.006,
+    "woodwind": 0.003,
+    "organ": 0.08,
+    "electronic": 0.155
+   }
+  },
+  "vocal": {
+   "kept": "003-proto-B-vocal",
+   "seconds": 47.787,
+   "minified_bytes": 5708,
+   "deflate_bytes": 3210,
+   "v40L_used_pct": 116.47,
+   "PQ": 6.121,
+   "CE": 4.985,
+   "lufs": -14.66,
+   "top_labels": [
+    [
+     "Choir",
+     0.133
+    ],
+    [
+     "Speech",
+     0.058
+    ],
+    [
+     "Chant",
+     0.055
+    ],
+    [
+     "Musical instrument",
+     0.053
+    ],
+    [
+     "Gospel music",
+     0.044
+    ],
+    [
+     "New-age music",
+     0.039
+    ]
+   ],
+   "families": {
+    "singing": 0.133,
+    "synthetic_singing": 0.002,
+    "synth": 0.025,
+    "classical": 0.023,
+    "keyboard": 0.037,
+    "plucked": 0.002,
+    "strings": 0.001,
+    "woodwind": 0.001,
+    "organ": 0.029,
+    "electronic": 0.039
+   }
+  }
+ },
+ "voice_experiments_on_the_vocal_prototype": {
+  "choir_with_strings": {
+   "PQ": 6.88,
+   "CE": 5.299,
+   "singing": 0.051,
+   "synth": 0.128,
+   "organ": 0.141,
+   "top": "Organ 0.141; Electronic organ 0.128; Musical instrument 0.114; Keyboard (musical) 0.113"
+  },
+  "choir_alone_more_scatter_and_vibrato": {
+   "PQ": 5.681,
+   "CE": 4.762,
+   "singing": 0.189,
+   "synth": 0.014,
+   "organ": 0.019,
+   "top": "Choir 0.189; Chant 0.106; Gospel music 0.045; Musical instrument 0.04"
+  },
+  "choir_more_scatter_and_vibrato_with_strings": {
+   "PQ": 6.338,
+   "CE": 4.878,
+   "singing": 0.1,
+   "synth": 0.059,
+   "organ": 0.085,
+   "top": "Choir 0.1; Organ 0.085; Musical instrument 0.073; Gospel music 0.07"
+  },
+  "strings_only_same_music": {
+   "PQ": 7.662,
+   "CE": 6.573,
+   "singing": 0.001,
+   "synth": 0.045,
+   "organ": 0.065,
+   "top": "Theme music 0.146; Background music 0.1; Musical instrument 0.096; Keyboard (musical) 0.088"
+  },
+  "plain_oscillator_control_same_music": {
+   "PQ": 7.458,
+   "CE": 5.544,
+   "singing": 0.001,
+   "synth": 0.156,
+   "organ": 0.443,
+   "top": "Organ 0.443; Keyboard (musical) 0.371; Piano 0.332; Musical instrument 0.252"
+  },
+  "soprano_solo_with_strings": {
+   "PQ": 6.899,
+   "CE": 5.84,
+   "singing": 0.007,
+   "synth": 0.678,
+   "organ": 0.034,
+   "top": "Theremin 0.678; Musical instrument 0.105; Keyboard (musical) 0.062; Piano 0.057"
+  },
+  "tenor_solo_with_strings": {
+   "PQ": 6.668,
+   "CE": 3.69,
+   "singing": 0.005,
+   "synth": 0.13,
+   "organ": 0.075,
+   "top": "Theremin 0.13; Musical instrument 0.092; Organ 0.075; Electronic organ 0.06"
+  }
+ },
+ "anchors_real_recordings": {
+  "piano": {
+   "what": "solo piano, Mozart sonata K.545, Allegro",
+   "PQ": 7.521,
+   "CE": 7.498,
+   "top": [
+    [
+     "Piano",
+     0.548
+    ],
+    [
+     "Keyboard (musical)",
+     0.453
+    ],
+    [
+     "Electric piano",
+     0.292
+    ],
+    [
+     "Musical instrument",
+     0.28
+    ]
+   ],
+   "families": {
+    "singing": 0.001,
+    "synthetic_singing": 0.0,
+    "synth": 0.009,
+    "classical": 0.056,
+    "keyboard": 0.548,
+    "plucked": 0.006,
+    "strings": 0.003,
+    "woodwind": 0.001,
+    "organ": 0.004,
+    "electronic": 0.02
+   }
+  },
+  "strings": {
+   "what": "string orchestra, Mozart K.525, Allegro",
+   "PQ": 8.246,
+   "CE": 8.101,
+   "top": [
+    [
+     "Violin, fiddle",
+     0.525
+    ],
+    [
+     "Cello",
+     0.368
+    ],
+    [
+     "Musical instrument",
+     0.354
+    ],
+    [
+     "Bowed string instrument",
+     0.328
+    ]
+   ],
+   "families": {
+    "singing": 0.016,
+    "synthetic_singing": 0.0,
+    "synth": 0.0,
+    "classical": 0.289,
+    "keyboard": 0.014,
+    "plucked": 0.005,
+    "strings": 0.525,
+    "woodwind": 0.002,
+    "organ": 0.001,
+    "electronic": 0.001
+   }
+  },
+  "quartet": {
+   "what": "string quartet, Mozart K.421",
+   "PQ": 7.932,
+   "CE": 7.929,
+   "top": [
+    [
+     "Music",
+     0.638
+    ],
+    [
+     "Cello",
+     0.566
+    ],
+    [
+     "Bowed string instrument",
+     0.494
+    ],
+    [
+     "Musical instrument",
+     0.398
+    ]
+   ],
+   "families": {
+    "singing": 0.004,
+    "synthetic_singing": 0.0,
+    "synth": 0.0,
+    "classical": 0.152,
+    "keyboard": 0.016,
+    "plucked": 0.006,
+    "strings": 0.7,
+    "woodwind": 0.003,
+    "organ": 0.001,
+    "electronic": 0.0
+   }
+  },
+  "flute": {
+   "what": "flute and orchestra, Mozart K.313",
+   "PQ": 7.529,
+   "CE": 7.53,
+   "top": [
+    [
+     "Flute",
+     0.712
+    ],
+    [
+     "Musical instrument",
+     0.335
+    ],
+    [
+     "Violin, fiddle",
+     0.324
+    ],
+    [
+     "Orchestra",
+     0.197
+    ]
+   ],
+   "families": {
+    "singing": 0.008,
+    "synthetic_singing": 0.0,
+    "synth": 0.001,
+    "classical": 0.197,
+    "keyboard": 0.015,
+    "plucked": 0.002,
+    "strings": 0.324,
+    "woodwind": 0.712,
+    "organ": 0.001,
+    "electronic": 0.002
+   }
+  },
+  "soprano": {
+   "what": "soprano solo with orchestra, Mozart K.339 Laudate Dominum",
+   "PQ": 7.832,
+   "CE": 7.442,
+   "top": [
+    [
+     "Music",
+     0.781
+    ],
+    [
+     "Orchestra",
+     0.323
+    ],
+    [
+     "Classical music",
+     0.273
+    ],
+    [
+     "Violin, fiddle",
+     0.213
+    ]
+   ],
+   "families": {
+    "singing": 0.877,
+    "synthetic_singing": 0.0,
+    "synth": 0.001,
+    "classical": 0.877,
+    "keyboard": 0.013,
+    "plucked": 0.003,
+    "strings": 0.213,
+    "woodwind": 0.001,
+    "organ": 0.001,
+    "electronic": 0.001
+   }
+  },
+  "choir": {
+   "what": "mixed choir with accompaniment, Mozart Ave verum corpus",
+   "PQ": 6.856,
+   "CE": 5.57,
+   "top": [
+    [
+     "Choir",
+     0.285
+    ],
+    [
+     "Opera",
+     0.206
+    ],
+    [
+     "Orchestra",
+     0.186
+    ],
+    [
+     "Classical music",
+     0.116
+    ]
+   ],
+   "families": {
+    "singing": 0.285,
+    "synthetic_singing": 0.0,
+    "synth": 0.002,
+    "classical": 0.206,
+    "keyboard": 0.017,
+    "plucked": 0.002,
+    "strings": 0.021,
+    "woodwind": 0.0,
+    "organ": 0.005,
+    "electronic": 0.057
+   }
+  }
+ },
+ "criteria": {
+  "a_heard_as_singing": {
+   "rule": "the voice scores closer to real singing than to a plain oscillator, and singing outranks synthesizer",
+   "frozen_prototype_singing": 0.133,
+   "frozen_prototype_synth": 0.025,
+   "best_variant_singing": 0.189,
+   "oscillator_control_singing": 0.001,
+   "real_choir_singing": 0.285,
+   "midpoint_control_to_real_choir": 0.143,
+   "soloists": {
+    "soprano_top_label": "Theremin 0.678",
+    "tenor_top_label": "Theremin 0.13"
+   },
+   "verdict": "partly met: the unaccompanied choir with extra scatter passes (0.189 against a midpoint of 0.143, singing far above synthesizer), the frozen prototype is just below (0.133), and the soloists fail (both heard as a theremin)"
+  },
+  "b_voice_does_not_hurt": {
+   "rule": "replacing the voices by instruments on the same music must not raise PQ or CE by more than 0.10",
+   "PQ_gain_without_voices": 0.78,
+   "CE_gain_without_voices": 1.27,
+   "PQ_gain_vs_most_choir_like_variant": 1.98,
+   "CE_gain_vs_most_choir_like_variant": 1.81,
+   "verdict": "failed: the same music scores much higher without the voices"
+  },
+  "c_fits": {
+   "rule": "the full piece must fit one version-40-L code with the voice engine included",
+   "prototype_engine_deflate_bytes": 3210,
+   "budget": 2724,
+   "verdict": "not followed to the end, because (b) had already failed: the vocal prototype needed 3,210 bytes for 48 s of music against a budget of 2,724; the slimmed instrumental engine alone is 2,170 bytes"
+  }
+ },
+ "decision": "classical instrumental"
+}

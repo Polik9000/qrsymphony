@@ -1,0 +1,550 @@
+{
+ "roundtrip": {
+  "parts": [
+   {
+    "part": 0,
+    "notes": 156,
+    "identical": true,
+    "first_difference": null
+   },
+   {
+    "part": 1,
+    "notes": 330,
+    "identical": true,
+    "first_difference": null
+   },
+   {
+    "part": 2,
+    "notes": 27,
+    "identical": true,
+    "first_difference": null
+   }
+  ],
+  "chords_checked": 1124,
+  "chord_mismatches": 0,
+  "ok": true
+ },
+ "voices": [
+  {
+   "voice": 0,
+   "notes_checked": 204,
+   "too_short": 1,
+   "silent": 0,
+   "mean_cents": -2.47,
+   "mean_abs_cents": 4.81,
+   "max_abs_cents": 34.24,
+   "within_15_cents": 188,
+   "worst": [
+    {
+     "tick": 961,
+     "midi": 69,
+     "measured_hz": 431.38,
+     "cents": -34.2
+    },
+    {
+     "tick": 993,
+     "midi": 69,
+     "measured_hz": 433.23,
+     "cents": -26.8
+    },
+    {
+     "tick": 970,
+     "midi": 71,
+     "measured_hz": 487.92,
+     "cents": -21.0
+    }
+   ],
+   "name": "fpM",
+   "instrument": "fortepiano"
+  },
+  {
+   "voice": 1,
+   "notes_checked": 224,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": -0.97,
+   "mean_abs_cents": 2.31,
+   "max_abs_cents": 9.45,
+   "within_15_cents": 224,
+   "worst": [
+    {
+     "tick": 30,
+     "midi": 57,
+     "measured_hz": 218.8,
+     "cents": -9.4
+    },
+    {
+     "tick": 702,
+     "midi": 57,
+     "measured_hz": 218.91,
+     "cents": -8.6
+    },
+    {
+     "tick": 294,
+     "midi": 57,
+     "measured_hz": 218.91,
+     "cents": -8.6
+    }
+   ],
+   "name": "fpA",
+   "instrument": "fortepiano"
+  },
+  {
+   "voice": 2,
+   "notes_checked": 64,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 3.18,
+   "mean_abs_cents": 9.58,
+   "max_abs_cents": 75.35,
+   "within_15_cents": 55,
+   "worst": [
+    {
+     "tick": 632,
+     "midi": 50,
+     "measured_hz": 153.36,
+     "cents": 75.4
+    },
+    {
+     "tick": 642,
+     "midi": 54,
+     "measured_hz": 192.53,
+     "cents": 69.1
+    },
+    {
+     "tick": 630,
+     "midi": 54,
+     "measured_hz": 191.08,
+     "cents": 56.0
+    }
+   ],
+   "name": "fpS",
+   "instrument": "fortepiano"
+  },
+  {
+   "voice": 3,
+   "notes_checked": 198,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": -1.35,
+   "mean_abs_cents": 5.78,
+   "max_abs_cents": 69.31,
+   "within_15_cents": 178,
+   "worst": [
+    {
+     "tick": 385,
+     "midi": 76,
+     "measured_hz": 633.38,
+     "cents": -69.3
+    },
+    {
+     "tick": 396,
+     "midi": 81,
+     "measured_hz": 862.68,
+     "cents": -34.4
+    },
+    {
+     "tick": 392,
+     "midi": 74,
+     "measured_hz": 598.97,
+     "cents": 34.0
+    }
+   ],
+   "name": "vnM",
+   "instrument": "strings"
+  },
+  {
+   "voice": 4,
+   "notes_checked": 12,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 2.04,
+   "mean_abs_cents": 4.31,
+   "max_abs_cents": 10.15,
+   "within_15_cents": 12,
+   "worst": [
+    {
+     "tick": 311,
+     "midi": 61,
+     "measured_hz": 278.81,
+     "cents": 10.2
+    },
+    {
+     "tick": 312,
+     "midi": 62,
+     "measured_hz": 292.43,
+     "cents": -7.3
+    },
+    {
+     "tick": 310,
+     "midi": 62,
+     "measured_hz": 294.71,
+     "cents": 6.1
+    }
+   ],
+   "name": "vnL",
+   "instrument": "strings"
+  },
+  {
+   "voice": 5,
+   "notes_checked": 84,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 1.41,
+   "mean_abs_cents": 2.85,
+   "max_abs_cents": 31.33,
+   "within_15_cents": 80,
+   "worst": [
+    {
+     "tick": 615,
+     "midi": 88,
+     "measured_hz": 1342.59,
+     "cents": 31.3
+    },
+    {
+     "tick": 918,
+     "midi": 79,
+     "measured_hz": 794.69,
+     "cents": 23.5
+    },
+    {
+     "tick": 167,
+     "midi": 86,
+     "measured_hz": 1188.82,
+     "cents": 20.7
+    }
+   ],
+   "name": "flM",
+   "instrument": "flute"
+  },
+  {
+   "voice": 6,
+   "notes_checked": 96,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": -2.6,
+   "mean_abs_cents": 11.71,
+   "max_abs_cents": 50.95,
+   "within_15_cents": 66,
+   "worst": [
+    {
+     "tick": 967,
+     "midi": 69,
+     "measured_hz": 453.14,
+     "cents": 50.9
+    },
+    {
+     "tick": 391,
+     "midi": 76,
+     "measured_hz": 675.5,
+     "cents": 42.1
+    },
+    {
+     "tick": 993,
+     "midi": 69,
+     "measured_hz": 430.43,
+     "cents": -38.1
+    }
+   ],
+   "name": "flU",
+   "instrument": "flute"
+  },
+  {
+   "voice": 7,
+   "notes_checked": 200,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 0.33,
+   "mean_abs_cents": 2.11,
+   "max_abs_cents": 6.32,
+   "within_15_cents": 200,
+   "worst": [
+    {
+     "tick": 612,
+     "midi": 71,
+     "measured_hz": 495.69,
+     "cents": 6.3
+    },
+    {
+     "tick": 822,
+     "midi": 69,
+     "measured_hz": 441.6,
+     "cents": 6.3
+    },
+    {
+     "tick": 380,
+     "midi": 69,
+     "measured_hz": 438.54,
+     "cents": -5.7
+    }
+   ],
+   "name": "v2I",
+   "instrument": "strings"
+  },
+  {
+   "voice": 8,
+   "notes_checked": 200,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 0.3,
+   "mean_abs_cents": 2.13,
+   "max_abs_cents": 6.37,
+   "within_15_cents": 200,
+   "worst": [
+    {
+     "tick": 612,
+     "midi": 67,
+     "measured_hz": 393.44,
+     "cents": 6.4
+    },
+    {
+     "tick": 1132,
+     "midi": 67,
+     "measured_hz": 393.38,
+     "cents": 6.1
+    },
+    {
+     "tick": 188,
+     "midi": 68,
+     "measured_hz": 413.86,
+     "cents": -6.0
+    }
+   ],
+   "name": "vaJ",
+   "instrument": "strings"
+  },
+  {
+   "voice": 9,
+   "notes_checked": 40,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 0.7,
+   "mean_abs_cents": 2.59,
+   "max_abs_cents": 6.04,
+   "within_15_cents": 40,
+   "worst": [
+    {
+     "tick": 232,
+     "midi": 69,
+     "measured_hz": 441.54,
+     "cents": 6.0
+    },
+    {
+     "tick": 888,
+     "midi": 66,
+     "measured_hz": 371.25,
+     "cents": 5.9
+    },
+    {
+     "tick": 768,
+     "midi": 71,
+     "measured_hz": 495.53,
+     "cents": 5.8
+    }
+   ],
+   "name": "v2S",
+   "instrument": "strings"
+  },
+  {
+   "voice": 10,
+   "notes_checked": 40,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 0.7,
+   "mean_abs_cents": 2.43,
+   "max_abs_cents": 6.83,
+   "within_15_cents": 40,
+   "worst": [
+    {
+     "tick": 848,
+     "midi": 62,
+     "measured_hz": 294.83,
+     "cents": 6.8
+    },
+    {
+     "tick": 768,
+     "midi": 67,
+     "measured_hz": 393.31,
+     "cents": 5.8
+    },
+    {
+     "tick": 232,
+     "midi": 67,
+     "measured_hz": 393.21,
+     "cents": 5.3
+    }
+   ],
+   "name": "vaS",
+   "instrument": "strings"
+  },
+  {
+   "voice": 11,
+   "notes_checked": 100,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 0.45,
+   "mean_abs_cents": 2.34,
+   "max_abs_cents": 7.17,
+   "within_15_cents": 100,
+   "worst": [
+    {
+     "tick": 984,
+     "midi": 50,
+     "measured_hz": 146.23,
+     "cents": -7.2
+    },
+    {
+     "tick": 352,
+     "midi": 50,
+     "measured_hz": 147.42,
+     "cents": 6.9
+    },
+    {
+     "tick": 400,
+     "midi": 57,
+     "measured_hz": 220.87,
+     "cents": 6.8
+    }
+   ],
+   "name": "vcB",
+   "instrument": "strings"
+  },
+  {
+   "voice": 12,
+   "notes_checked": 95,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": 0.95,
+   "mean_abs_cents": 2.52,
+   "max_abs_cents": 8.37,
+   "within_15_cents": 95,
+   "worst": [
+    {
+     "tick": 1128,
+     "midi": 43,
+     "measured_hz": 98.47,
+     "cents": 8.4
+    },
+    {
+     "tick": 636,
+     "midi": 38,
+     "measured_hz": 73.76,
+     "cents": 8.1
+    },
+    {
+     "tick": 644,
+     "midi": 38,
+     "measured_hz": 73.1,
+     "cents": -7.5
+    }
+   ],
+   "name": "cbB",
+   "instrument": "strings"
+  },
+  {
+   "voice": 13,
+   "notes_checked": 35,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": -0.73,
+   "mean_abs_cents": 0.73,
+   "max_abs_cents": 0.9,
+   "within_15_cents": 35,
+   "worst": [
+    {
+     "tick": 332,
+     "midi": 57,
+     "measured_hz": 219.89,
+     "cents": -0.9
+    },
+    {
+     "tick": 896,
+     "midi": 55,
+     "measured_hz": 195.9,
+     "cents": -0.9
+    },
+    {
+     "tick": 320,
+     "midi": 55,
+     "measured_hz": 195.9,
+     "cents": -0.9
+    }
+   ],
+   "name": "pzB",
+   "instrument": "pizzicato"
+  },
+  {
+   "voice": 14,
+   "notes_checked": 7,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": -0.69,
+   "mean_abs_cents": 2.67,
+   "max_abs_cents": 5.05,
+   "within_15_cents": 7,
+   "worst": [
+    {
+     "tick": 528,
+     "midi": 57,
+     "measured_hz": 219.36,
+     "cents": -5.1
+    },
+    {
+     "tick": 560,
+     "midi": 62,
+     "measured_hz": 293.13,
+     "cents": -3.2
+    },
+    {
+     "tick": 568,
+     "midi": 59,
+     "measured_hz": 247.35,
+     "cents": 2.9
+    }
+   ],
+   "name": "vcX",
+   "instrument": "strings"
+  },
+  {
+   "voice": 15,
+   "notes_checked": 19,
+   "too_short": 0,
+   "silent": 0,
+   "mean_cents": -0.23,
+   "mean_abs_cents": 1.92,
+   "max_abs_cents": 3.41,
+   "within_15_cents": 19,
+   "worst": [
+    {
+     "tick": 680,
+     "midi": 86,
+     "measured_hz": 1172.35,
+     "cents": -3.4
+    },
+    {
+     "tick": 720,
+     "midi": 81,
+     "measured_hz": 881.7,
+     "cents": 3.3
+    },
+    {
+     "tick": 760,
+     "midi": 81,
+     "measured_hz": 881.63,
+     "cents": 3.2
+    }
+   ],
+   "name": "flX",
+   "instrument": "flute"
+  }
+ ],
+ "isolated": false,
+ "sounded_notes": 1631,
+ "summary": {
+  "notes_checked": 1618,
+  "too_short": 1,
+  "within_15_cents": 1539,
+  "silent": 0,
+  "max_abs_cents": 75.35
+ }
+}

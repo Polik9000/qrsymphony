@@ -1,0 +1,201 @@
+QR OPUS 2 — STATISTICS
+(every value below is read from a measurement file in experiments/; nothing is typed by hand)
+generated 2026-11-13T06:10:10
+
+URL
+  final URL length                    6688 bytes (UTF-8; pure ASCII, 6688 characters)
+  SHA-256 of the URL                  f4a2dad8b274b98e1735862270132fd449db61f42fa9c5625902a3f4a2cad7e5
+  layout                              data:text/html, + 202-byte inflate bootstrap + 6471 decimal digits
+
+QR CODE
+  symbols                             1 (standard QR Code, Model 2; no Structured Append, no ECI)
+  version                             40  (177 x 177 modules)
+  error correction level              L  (mask pattern 2)
+  segment 1                           byte mode, 217 characters, 20 header + 1736 data bits
+  segment 2                           numeric mode, 6471 characters, 18 header + 21570 data bits
+  total encoded capacity              23648 data bits = 2956 data codewords
+  bits used                           23344  (98.71 % of capacity, 304 bits spare)
+  final.png                           1480 x 1480 px, 8 px per module, 4-module quiet zone
+  final.svg                           vector, same modules as the PNG: True
+
+CODE AND COMPRESSION
+  readable page source (final.html)   18062 bytes  (engine 15573 bytes with a test score; the music as written: 7435 bytes)
+  minified JavaScript                 4652 bytes   (esbuild, then terser)
+  compressed payload                  2687 bytes of 2724 available   (57.8 % of the minified code)
+  payload as text                     6471 decimal digits (the deflate stream read as one big-endian integer)
+  compression algorithm               raw DEFLATE (RFC 1951), produced by zopfli (1000 iterations)
+  decompression                       the browser's built-in DecompressionStream('deflate-raw'); BigInt() parses the digits;
+                                      bootstrap = 202 bytes of HTML/JS in the URL, no decompressor is shipped
+  the score inside the page           703 characters for 513 written notes in 3 parts (235, 385, 83), 96 for the voices, 184 for the sections
+  what the music costs                engine + player with a one-note test score: 2170 bytes compressed; the complete piece: 2687 -> the score adds 517 bytes
+      part 0: 235 characters, 149 bytes when compressed alone; longest literal repeat 16 characters (bar 2 again at bar 44)
+      part 1: 385 characters, 177 bytes when compressed alone; longest literal repeat 81 characters (bar 15 again at bar 53)
+      part 2: 83 characters, 52 bytes when compressed alone; longest literal repeat 10 characters (bar 1 again at bar 20)
+
+MUSIC
+  title                               Allegro in G
+  composition duration                137.899 s  (2 min 17.9 s; 73 bars at 132 quarter notes per minute + ritardandi + hall)
+  sample rate                         48000 Hz, stereo, 32-bit float rendering (final.wav: 16-bit PCM)
+  voices (who plays what)             16: fpM=fortepiano, fpA=fortepiano, fpS=fortepiano, vnM=strings, vnL=strings, flM=flute, flU=flute, v2I=strings, vaJ=strings, v2S=strings, vaS=strings, vcB=strings, cbB=strings, pzB=pizzicato, vcX=strings, flX=flute
+  keys (capital = major)              G, then from bar 10: D, bar 12: A, bar 13: D, bar 29: d, bar 32: a, bar 35: G, bar 68: C, bar 69: G
+  hall                                8 feedback delay lines; reverberation time 2.15 s (250 Hz 2.48, 1 kHz 1.91, 4 kHz 0.77, 8 kHz 0.4 s), echo density after 150 ms 0.66 (1 = like noise)
+
+SIGNAL MEASUREMENTS of final.wav (objective analysis, not listening)
+  peak / true peak                    -2.62 dBFS / -2.61 dBTP;  samples at full scale: 0
+  integrated loudness                 -15.54 LUFS (ITU-R BS.1770);  RMS -18.55 dBFS;  crest factor 15.93 dB;  loudness range about 8.2 LU
+  DC offset                           [-5.3e-05, 4.2e-05]
+  leading / trailing silence          10 ms / 3590 ms;  last 50 ms peak -240.0 dBFS
+  longest silence inside the piece    410 ms at 133.87 s
+  stereo                              L/R correlation 0.706, mono fold-down -0.67 LU, below 120 Hz correlation 0.689
+  spectral balance (% of energy)      {'sub_20_60': 0.6, 'bass_60_250': 21.13, 'lowmid_250_500': 25.23, 'mid_500_2k': 49.6, 'highmid_2k_6k': 3.35, 'high_6k_12k': 0.06, 'air_12k_20k': 0.03}
+  spectral tilt                       -3.23 dB/octave;  loss when high-passed at 200 Hz (small speaker): -0.6 LU
+  key estimate of the whole file      D major (r 0.826), B minor (r 0.753), G major (r 0.753)
+                                      (the piece is in G major but spends 19 of its 73 bars in D major; per section: see SCORE CHECKS)
+  quality-prediction model            PQ 8.239, CE 7.322, PC 4.147, CU 8.07  (Audiobox Aesthetics, 1-10; a model, NOT a listening test)
+  audio tagger, top labels            Keyboard (musical) 0.138, Piano 0.131, Electric piano 0.119, Video game music 0.115, Background music 0.11, Musical instrument 0.105  (AudioSet model; a model, NOT a listening test)
+
+SCORE CHECKS
+  packed score read back by the page  identical to what the composer tool packed: True  (part 0: 156 notes, part 1: 330 notes, part 2: 27 notes; 1124 of 1124 sixteenths with the same chord)
+  notes sounded                       1631 (the continuo player adds inner voices and broken chords to the 513 written notes; voices that double the melody play it again)
+  tuning, each note on its own        1616 of 1616 measured notes within 15 cents of equal temperament (largest deviation 9.53 cents; silent notes 0)
+                                      (every voice rendered alone, without the hall, damper and releases shortened for the measurement
+                                      only; trills not measured, 3 notes too short to measure)
+  tuning, exactly as rendered         1539 of 1618 within 15 cents (largest deviation 75.35 cents): in fast
+                                      passages the previous note is still ringing and pulls the measured pitch towards it
+      voice instrument      on its own: within 15 c / measured, largest      as rendered: within 15 c, largest
+      fpM   fortepiano   204 of  204,   3.03 cents               188,  34.24 cents
+      fpA   fortepiano   224 of  224,   0.81 cents               224,   9.45 cents
+      fpS   fortepiano    64 of   64,   2.01 cents                55,  75.35 cents
+      vnM   strings      198 of  198,   7.84 cents               178,  69.31 cents
+      vnL   strings       12 of   12,   5.12 cents                12,  10.15 cents
+      flM   flute         84 of   84,   3.40 cents                80,  31.33 cents
+      flU   flute         94 of   94,   4.03 cents                66,  50.95 cents
+      v2I   strings      200 of  200,   7.40 cents               200,   6.32 cents
+      vaJ   strings      200 of  200,   7.81 cents               200,   6.37 cents
+      v2S   strings       40 of   40,   6.59 cents                40,   6.04 cents
+      vaS   strings       40 of   40,   5.97 cents                40,   6.83 cents
+      vcB   strings      100 of  100,   9.53 cents               100,   7.17 cents
+      cbB   strings       95 of   95,   8.49 cents                95,   8.37 cents
+      pzB   pizzicato     35 of   35,   0.91 cents                35,   0.90 cents
+      vcX   strings        7 of    7,   4.91 cents                 7,   5.05 cents
+      flX   flute         19 of   19,   3.51 cents                19,   3.41 cents
+  key of each formal section          (Krumhansl-Kessler key profiles; left: from the notes the page played, right: from the audio)
+      bars 1-8    first theme                              score: G major                    notes: G major (0.89)   audio: B minor (0.83)
+      bars 9-14   transition (modulates)                   score: G major -> D major         notes: D major (0.79)   audio: A major (0.66)
+      bars 15-28  second theme + closing group             score: D major                    notes: D major (0.98)   audio: D major (0.80)
+      bars 29-32  development: theme in minor              score: D minor                    notes: D minor (0.78)   audio: D minor (0.73)
+      bars 33-37  development: sequence                    score: A minor -> G major         notes: G major (0.77)   audio: A minor (0.78)
+      bars 38-42  development: dominant pedal              score: G major (on its dominant)  notes: D major (0.84)   audio: D major (0.56)
+      bars 43-50  recapitulation: first theme              score: G major                    notes: G major (0.88)   audio: B minor (0.86)
+      bars 51-66  recapitulation: second theme + closing   score: G major                    notes: G major (0.97)   audio: G major (0.82)
+      bars 67-73  coda                                     score: G major                    notes: G major (0.88)   audio: G major (0.72)
+      (the two methods weigh notes differently: sounding energy versus written length and loudness. Where the fortepiano
+       leads the first theme, the audio estimate prefers B minor, whose key profile shares six of seven notes with G major;
+       the cause was not established - discounting the 4th and 5th harmonics as well did not change it)
+  parallel fifths / octaves           0 between the written parts
+  notes on the beat                   247, of which 226 belong to the chord of the figured bass; the other 21 are the intended appoggiaturas and passing notes
+  ranges                              part 0: D2..A3, part 1: D4..D6, part 2: G3..D6
+
+HOW THE DIRECTION WAS CHOSEN (two frozen prototypes; models, not ears)
+  prototype-classical.wav             43.7 s  PQ 8.056  CE 7.197   tagger: Video game music 0.155, Theme music 0.147, Keyboard (musical) 0.137, Background music 0.114
+  prototype-vocal.wav                 47.8 s  PQ 6.121  CE 4.985   tagger: Choir 0.133, Speech 0.058, Chant 0.055, Musical instrument 0.053
+  the same vocal music, varied        (experiments/sweeps.csv, sweep 03-voices)
+      choir with strings                             PQ 6.88  CE 5.30  singing 0.051  synthesizer 0.128  top: Organ 0.141
+      choir alone more scatter and vibrato           PQ 5.68  CE 4.76  singing 0.189  synthesizer 0.014  top: Choir 0.189
+      choir more scatter and vibrato with strings    PQ 6.34  CE 4.88  singing 0.100  synthesizer 0.059  top: Choir 0.1
+      strings only same music                        PQ 7.66  CE 6.57  singing 0.001  synthesizer 0.045  top: Theme music 0.146
+      plain oscillator control same music            PQ 7.46  CE 5.54  singing 0.001  synthesizer 0.156  top: Organ 0.443
+      soprano solo with strings                      PQ 6.90  CE 5.84  singing 0.007  synthesizer 0.678  top: Theremin 0.678
+      tenor solo with strings                        PQ 6.67  CE 3.69  singing 0.005  synthesizer 0.130  top: Theremin 0.13
+  real recordings on the same models  (experiments/reference/, a measuring scale only)
+      piano    solo piano, Mozart sonata K.545, Allegro             PQ 7.521  CE 7.498  top: Piano 0.548, Keyboard (musical) 0.453, Electric piano 0.292
+      strings  string orchestra, Mozart K.525, Allegro              PQ 8.246  CE 8.101  top: Violin, fiddle 0.525, Cello 0.368, Musical instrument 0.354
+      quartet  string quartet, Mozart K.421                         PQ 7.932  CE 7.929  top: Music 0.638, Cello 0.566, Bowed string instrument 0.494
+      flute    flute and orchestra, Mozart K.313                    PQ 7.529  CE 7.53  top: Flute 0.712, Musical instrument 0.335, Violin, fiddle 0.324
+      soprano  soprano solo with orchestra, Mozart K.339 Laudate Do PQ 7.832  CE 7.442  top: Music 0.781, Orchestra 0.323, Classical music 0.273
+      choir    mixed choir with accompaniment, Mozart Ave verum cor PQ 6.856  CE 5.57  top: Choir 0.285, Opera 0.206, Orchestra 0.186
+  rule a (heard as singing)           partly met: the unaccompanied choir with extra scatter passes (0.189 against a midpoint of 0.143, singing far above synthesizer), the frozen prototype is just below (0.133), and the soloists fail (both heard as a theremin)
+  rule b (voice does not hurt)        failed: the same music scores much higher without the voices: PQ +0.78, CE +1.27 when the voices are replaced by strings
+  decision                            classical instrumental
+
+OPTIMISATION ITERATIONS (allowed: 6)
+  D1  first complete draft: 72-bar sonata movement on the lean instrumental  PQ 8.125  CE  7.08  2634 B   baseline
+  1   close the drops to silence at section ends; set levels from the stems  PQ 8.131  CE 7.082  2633 B   kept: measured defect removed (models unchanged)
+  2   fortepiano string model: softer hammer, slower damper, more string noi PQ 8.233  CE 7.283  2633 B   kept: PQ +0.10, CE +0.20 on the whole piece
+  3   string section and flute: slower bow attack and release (and the forte PQ 8.232  CE 7.288  2629 B   kept (harmless) but no gain on the whole piece: not meaningful
+  4   performance rules: more timing scatter between the players             PQ 8.239  CE 7.338  2629 B   kept: CE +0.05, exactly at the noise threshold
+  5   the hall: wet level, decay time, damping                               PQ -      CE -         - B   no variant better than +-0.03: hall left unchanged; not meaningful
+  6   composition: a new flute line above the recapitulated theme; tonic - d PQ 8.239  CE 7.322  2687 B   kept by craft: both models neutral (PQ +0.00, CE -0.02); not meaningful by the numbers
+
+VERIFICATION RESULTS
+  URL -> JS -> URL round trip          identical: True (asserted during the build)
+  QR decode, zxing-cpp              decoded: True, byte-identical to final-url.txt: True, reports EC level L
+  QR decode, opencv                 decoded: True, byte-identical to final-url.txt: True
+  QR decode, jsqr                   decoded: True, byte-identical to final-url.txt: True, segments [{'type': 'byte', 'length': 217}, {'type': 'numeric', 'length': 6471}]
+  QR decode, zxing-wasm             decoded: True, byte-identical to final-url.txt: True
+  read from the PNG pixels            version 40, EC level L, mask 2, format BCH ok: True, quiet zone 4.0 modules
+  QR decode of rasterised SVG         decoded: True, byte-identical: True
+  second, independent QR encoder      segno 1.6.6, same segments / level / mask 2: module matrix identical to final.png: True (0 differing modules)
+  final.html vs URL payload audio     same length: True, max sample difference 0.0, bit-identical: True
+  Node render of the URL payload      101 buffers, schedule gaps 0 frames, overlaps 0, replay re-schedules 101 buffers
+  QR scan simulation (zxing-cpp)      passes/3 after degradation:
+      module size (px)                                     6.0:3/3  4.0:3/3  3.0:3/3  2.5:3/3  2.0:3/3  1.7:3/3  1.5:3/3
+      gaussian blur sigma at 4 px/module                   0.6:3/3  1.0:3/3  1.4:3/3  1.8:3/3  2.2:0/3
+      sensor noise sigma (of 255) at 4 px/module           10:3/3  25:3/3  40:3/3  60:0/3  80:0/3
+      JPEG quality at 4 px/module                          70:3/3  40:3/3  20:3/3  10:3/3  5:3/3
+      rotation (degrees) at 4 px/module                    2:3/3  7:3/3  15:3/3  30:3/3  45:3/3
+      perspective tilt (fraction of width) at 4 px/module  0.03:3/3  0.06:3/3  0.10:3/3  0.15:3/3
+      low contrast (black..white levels) at 4 px/module    40-215:3/3  80-175:3/3  100-155:3/3  115-140:3/3
+      randomly flipped modules (%)                         0.2:3/3  0.4:3/3  0.6:3/3  0.8:2/3  1.2:0/3  2.0:0/3
+      phone-photo mix (px/module, blur, noise, JPEG, tilt) 4.0/0.7/8/70/0.03:3/3  3.0/0.7/8/60/0.03:3/3  3.0/1.0/12/50/0.05:3/3  2.5/1.0/12/50/0.05:0/3
+  Firefox (Playwright build)
+      browser                           firefox 155.0
+      before click                      label '▶ PLAY', title 'Allegro in G', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.048 s per second
+      analyser tap on destination       RMS 0.03613 .. 0.10304  non-silent: True
+      schedule                          101 buffers, 137.8987 s, max scheduling error 8.2e-15 s
+      render-ahead speed                25.5 x real time
+      samples vs Node reference render  max difference 0.00e+00, mean 0.00e+00, correlation 1.000000000000, bit-identical: True
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      full-length real-time playback    returned to PLAY by itself: True after 138.2 s (music 137.9 s)
+      page errors / network requests    0 / 0 (offline mode: True)
+  Mozilla Firefox, stock release
+      browser                           Mozilla Firefox 160.0 (build 20261104181552), geckodriver 0.37.1
+      opened via                        address bar: clipboard paste + Enter (address-bar text identical to URL: True, Work Offline: True)
+      location.href == final URL        True   navigator.onLine: False
+      autoplay policy active            context created without a gesture stays 'suspended'
+      before click                      label '▶ PLAY', title 'Allegro in G', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.008 s per second
+      analyser tap on destination       RMS 0.04724 .. 0.11547  non-silent: True
+      schedule                          101 buffers, 137.8987 s, max scheduling error 3.4e-14 s
+      render-ahead speed                28.4 x real time
+      samples vs Node reference render  max difference 0.00e+00, mean 0.00e+00, correlation 1.000000000000, bit-identical: True
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      full-length real-time playback    returned to PLAY by itself: True after 137.9 s (music 137.9 s)
+      network resources loaded          0 (performance resource entries, Work Offline mode)
+  Chromium (Playwright)
+      browser                           chromium 153.0.8010.12
+      before click                      label '▶ PLAY', title 'Allegro in G', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.072 s per second
+      analyser tap on destination       RMS 0.04404 .. 0.12311  non-silent: True
+      schedule                          101 buffers, 137.8987 s, max scheduling error 8.2e-15 s
+      render-ahead speed                10.4 x real time
+      samples vs Node reference render  max difference 0.00e+00, mean 0.00e+00, correlation 1.000000000000, bit-identical: True
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      page errors / network requests    0 / 0 (offline mode: True)
+  Google Chrome stable
+      browser                           chromium 157.0.8103.51
+      before click                      label '▶ PLAY', title 'Allegro in G', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.091 s per second
+      analyser tap on destination       RMS 0.05002 .. 0.10232  non-silent: True
+      schedule                          101 buffers, 137.8987 s, max scheduling error 8.2e-15 s
+      render-ahead speed                11.1 x real time
+      samples vs Node reference render  max difference 0.00e+00, mean 0.00e+00, correlation 1.000000000000, bit-identical: True
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      page errors / network requests    0 / 0 (offline mode: True)
+  first project left untouched        174 files fingerprinted before the work; changed: 0, missing: 0, added outside opus2/: 0; identical: True
+
+NOT TESTED (no hardware / software for it in this environment)
+  * listening: nobody and nothing heard the music during development; all audio claims are measurements or model scores
+  * scanning the printed or displayed code with a physical phone camera (only software decoders + simulations)
+  * Firefox for Android (same Gecko engine as the tested desktop builds, but not run here); Safari

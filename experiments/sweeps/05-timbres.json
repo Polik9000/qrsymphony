@@ -1,0 +1,19 @@
+{
+  "base": "src/song.js",
+  "variants": {
+    "arp-tri": [["const arp = lowpass(3, saw(arpPhase, arpInc) + saw(arpPhase2, arpInc), .04 + (.08 + .4 * bright) * arpCut, .55) * arpAmp;", "const arp = 2.5 * (tri(arpPhase) + tri(arpPhase2)) * arpAmp;"]],
+    "arp-darker": [["const arp = lowpass(3, saw(arpPhase, arpInc) + saw(arpPhase2, arpInc), .04 + (.08 + .4 * bright) * arpCut, .55) * arpAmp;", "const arp = lowpass(3, saw(arpPhase, arpInc) + saw(arpPhase2, arpInc), .04 + (.05 + .2 * bright) * arpCut, .55) * arpAmp;"]],
+    "arp-brighter": [["const arp = lowpass(3, saw(arpPhase, arpInc) + saw(arpPhase2, arpInc), .04 + (.08 + .4 * bright) * arpCut, .55) * arpAmp;", "const arp = lowpass(3, saw(arpPhase, arpInc) + saw(arpPhase2, arpInc), .06 + (.15 + .6 * bright) * arpCut, .55) * arpAmp;"]],
+    "arp-louder": [["arp * .17 + lead", "arp * .26 + lead"]],
+    "pad-darker": [["padCut = .02 * 2 ** (5 * bright);", "padCut = .02 * 2 ** (4 * bright);"]],
+    "pad-brighter": [["padCut = .02 * 2 ** (5 * bright);", "padCut = .03 * 2 ** (5 * bright);"]],
+    "pad-quieter": [["const padGain = (.04 + .025 * bright) * duck;", "const padGain = (.025 + .015 * bright) * duck;"]],
+    "bass-louder": [["bass * .36", "bass * .5"]],
+    "bass-brighter": [[".04 + .2 * bassCut, .9)", ".06 + .35 * bassCut, .7)"]],
+    "kick-louder": [["kick * .72", "kick * .9"]],
+    "hats-1.0": [["hiss * hatEnv * .7", "hiss * hatEnv * 1"]],
+    "clap-louder": [["clap * .45", "clap * .7"]],
+    "drive-1.3": [["L[k] = tanh(centre + tone + wideL + echoOutL + wetL * .2) * fade;", "L[k] = tanh(1.3 * (centre + tone + wideL + echoOutL + wetL * .2)) * fade;"], ["R[k] = tanh(centre + tone + wideR + echoOutR + wetR * .2) * fade;", "R[k] = tanh(1.3 * (centre + tone + wideR + echoOutR + wetR * .2)) * fade;"]],
+    "drive-0.8": [["L[k] = tanh(centre + tone + wideL + echoOutL + wetL * .2) * fade;", "L[k] = tanh(.8 * (centre + tone + wideL + echoOutL + wetL * .2)) * fade;"], ["R[k] = tanh(centre + tone + wideR + echoOutR + wetR * .2) * fade;", "R[k] = tanh(.8 * (centre + tone + wideR + echoOutR + wetR * .2)) * fade;"]]
+  }
+}

@@ -1,0 +1,1276 @@
+{
+ "file": "preview.wav",
+ "sample_rate": 48000,
+ "channels": 2,
+ "frames": 6819840,
+ "duration_s": 142.08,
+ "peak_dbfs": [
+  -0.86,
+  -0.87
+ ],
+ "true_peak_dbtp": -0.84,
+ "full_scale_samples": 0,
+ "rms_dbfs": -12.63,
+ "crest_factor_db": 11.77,
+ "lufs_integrated": -10.59,
+ "lufs_short_term_max": -7.93,
+ "loudness_range_approx_lu": 6.09,
+ "dc_offset": [
+  0.00067,
+  0.000683
+ ],
+ "leading_silence_ms": 0,
+ "trailing_silence_ms": 1000,
+ "last_50ms_peak_dbfs": -90.3,
+ "first_sample_abs": 0.00531,
+ "longest_internal_gap_ms": 300,
+ "longest_internal_gap_at_s": 140.76,
+ "stereo_correlation": 0.784,
+ "side_to_mid_db": -9.16,
+ "mono_folddown_lu": -0.64,
+ "bass_below_120hz_correlation": 0.997,
+ "max_sample_jump": 0.747,
+ "jumps_over_0p25": 42024,
+ "jumps_over_0p5": 560,
+ "band_energy_pct": {
+  "sub_20_60": 27.12,
+  "bass_60_250": 34.09,
+  "lowmid_250_500": 9.34,
+  "mid_500_2k": 24.42,
+  "highmid_2k_6k": 2.87,
+  "high_6k_12k": 1.66,
+  "air_12k_20k": 0.51
+ },
+ "spectral_centroid_hz": 627.7,
+ "spectral_tilt_db_per_octave": -1.99,
+ "small_speaker_loss_lu": -1.8,
+ "energy_above_16k_pct": 0.186,
+ "chroma_pct": {
+  "C": 9.1,
+  "C#": 5.0,
+  "D": 9.7,
+  "D#": 5.8,
+  "E": 9.3,
+  "F": 9.9,
+  "F#": 7.3,
+  "G": 9.1,
+  "G#": 7.6,
+  "A": 10.0,
+  "A#": 9.8,
+  "B": 7.5
+ },
+ "key_estimates": [
+  {
+   "key": "F major",
+   "r": 0.709
+  },
+  {
+   "key": "D minor",
+   "r": 0.668
+  },
+  {
+   "key": "A minor",
+   "r": 0.594
+  }
+ ],
+ "tempo_estimate_bpm": 62.5,
+ "beat_periodicity": 0.941,
+ "bars": [
+  {
+   "bar": 0,
+   "rms_db": -18.7,
+   "peak_db": -7.9,
+   "top_pcs": [
+    "D",
+    "A",
+    "F#",
+    "F"
+   ],
+   "dissonance": 0.0299,
+   "chord": "Dm",
+   "in_chord_pct": 52.3,
+   "in_scale_pct": 67.9
+  },
+  {
+   "bar": 1,
+   "rms_db": -19.0,
+   "peak_db": -7.7,
+   "top_pcs": [
+    "D",
+    "F",
+    "F#",
+    "G#"
+   ],
+   "dissonance": 0.0411,
+   "chord": "Dm",
+   "in_chord_pct": 47.7,
+   "in_scale_pct": 69.3
+  },
+  {
+   "bar": 2,
+   "rms_db": -19.4,
+   "peak_db": -8.2,
+   "top_pcs": [
+    "D",
+    "A#",
+    "F",
+    "F#"
+   ],
+   "dissonance": 0.0334,
+   "chord": "A#",
+   "in_chord_pct": 54.0,
+   "in_scale_pct": 74.8
+  },
+  {
+   "bar": 3,
+   "rms_db": -18.9,
+   "peak_db": -7.3,
+   "top_pcs": [
+    "A#",
+    "D",
+    "C",
+    "F"
+   ],
+   "dissonance": 0.0422,
+   "chord": "A#",
+   "in_chord_pct": 54.5,
+   "in_scale_pct": 81.7
+  },
+  {
+   "bar": 4,
+   "rms_db": -17.0,
+   "peak_db": -4.1,
+   "top_pcs": [
+    "F",
+    "A",
+    "C",
+    "A#"
+   ],
+   "dissonance": 0.0506,
+   "chord": "F",
+   "in_chord_pct": 49.9,
+   "in_scale_pct": 75.6
+  },
+  {
+   "bar": 5,
+   "rms_db": -18.1,
+   "peak_db": -5.6,
+   "top_pcs": [
+    "F",
+    "A",
+    "G",
+    "B"
+   ],
+   "dissonance": 0.0533,
+   "chord": "F",
+   "in_chord_pct": 49.3,
+   "in_scale_pct": 73.8
+  },
+  {
+   "bar": 6,
+   "rms_db": -17.4,
+   "peak_db": -4.2,
+   "top_pcs": [
+    "E",
+    "G",
+    "C",
+    "G#"
+   ],
+   "dissonance": 0.0487,
+   "chord": "C",
+   "in_chord_pct": 49.4,
+   "in_scale_pct": 71.1
+  },
+  {
+   "bar": 7,
+   "rms_db": -17.2,
+   "peak_db": -5.2,
+   "top_pcs": [
+    "C",
+    "E",
+    "G",
+    "G#"
+   ],
+   "dissonance": 0.062,
+   "chord": "C",
+   "in_chord_pct": 46.0,
+   "in_scale_pct": 67.5
+  },
+  {
+   "bar": 8,
+   "rms_db": -12.4,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "A#",
+    "F",
+    "D",
+    "F#"
+   ],
+   "dissonance": 0.1121,
+   "chord": "Dm",
+   "in_chord_pct": 32.3,
+   "in_scale_pct": 61.3
+  },
+  {
+   "bar": 9,
+   "rms_db": -12.6,
+   "peak_db": -2.3,
+   "top_pcs": [
+    "A#",
+    "D",
+    "F",
+    "G#"
+   ],
+   "dissonance": 0.1275,
+   "chord": "A#",
+   "in_chord_pct": 57.1,
+   "in_scale_pct": 66.7
+  },
+  {
+   "bar": 10,
+   "rms_db": -12.6,
+   "peak_db": -2.3,
+   "top_pcs": [
+    "F",
+    "A",
+    "C",
+    "D#"
+   ],
+   "dissonance": 0.1074,
+   "chord": "F",
+   "in_chord_pct": 56.8,
+   "in_scale_pct": 72.5
+  },
+  {
+   "bar": 11,
+   "rms_db": -12.5,
+   "peak_db": -1.6,
+   "top_pcs": [
+    "C",
+    "E",
+    "G",
+    "F"
+   ],
+   "dissonance": 0.1116,
+   "chord": "C",
+   "in_chord_pct": 57.5,
+   "in_scale_pct": 78.1
+  },
+  {
+   "bar": 12,
+   "rms_db": -12.5,
+   "peak_db": -2.5,
+   "top_pcs": [
+    "D",
+    "F",
+    "A",
+    "F#"
+   ],
+   "dissonance": 0.1225,
+   "chord": "Dm",
+   "in_chord_pct": 50.1,
+   "in_scale_pct": 73.1
+  },
+  {
+   "bar": 13,
+   "rms_db": -12.5,
+   "peak_db": -2.5,
+   "top_pcs": [
+    "A#",
+    "D",
+    "F",
+    "G#"
+   ],
+   "dissonance": 0.1231,
+   "chord": "A#",
+   "in_chord_pct": 58.0,
+   "in_scale_pct": 64.9
+  },
+  {
+   "bar": 14,
+   "rms_db": -12.5,
+   "peak_db": -2.5,
+   "top_pcs": [
+    "G",
+    "A#",
+    "B",
+    "D"
+   ],
+   "dissonance": 0.108,
+   "chord": "Gm",
+   "in_chord_pct": 52.3,
+   "in_scale_pct": 70.2
+  },
+  {
+   "bar": 15,
+   "rms_db": -12.4,
+   "peak_db": -2.2,
+   "top_pcs": [
+    "A",
+    "C#",
+    "E",
+    "G"
+   ],
+   "dissonance": 0.1157,
+   "chord": "A",
+   "in_chord_pct": 59.0,
+   "in_scale_pct": 86.9
+  },
+  {
+   "bar": 16,
+   "rms_db": -11.2,
+   "peak_db": -1.6,
+   "top_pcs": [
+    "D",
+    "F",
+    "A",
+    "F#"
+   ],
+   "dissonance": 0.1203,
+   "chord": "Dm",
+   "in_chord_pct": 39.0,
+   "in_scale_pct": 65.4
+  },
+  {
+   "bar": 17,
+   "rms_db": -11.5,
+   "peak_db": -2.1,
+   "top_pcs": [
+    "D",
+    "A#",
+    "F",
+    "G#"
+   ],
+   "dissonance": 0.1257,
+   "chord": "A#",
+   "in_chord_pct": 54.6,
+   "in_scale_pct": 69.1
+  },
+  {
+   "bar": 18,
+   "rms_db": -11.5,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "F",
+    "A",
+    "C",
+    "A#"
+   ],
+   "dissonance": 0.0922,
+   "chord": "F",
+   "in_chord_pct": 49.4,
+   "in_scale_pct": 74.2
+  },
+  {
+   "bar": 19,
+   "rms_db": -11.6,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "E",
+    "C",
+    "F",
+    "G"
+   ],
+   "dissonance": 0.1144,
+   "chord": "C",
+   "in_chord_pct": 51.6,
+   "in_scale_pct": 78.5
+  },
+  {
+   "bar": 20,
+   "rms_db": -11.5,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "D",
+    "F",
+    "F#",
+    "A"
+   ],
+   "dissonance": 0.1248,
+   "chord": "Dm",
+   "in_chord_pct": 46.1,
+   "in_scale_pct": 71.3
+  },
+  {
+   "bar": 21,
+   "rms_db": -11.6,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "D",
+    "A#",
+    "F",
+    "G#"
+   ],
+   "dissonance": 0.1248,
+   "chord": "A#",
+   "in_chord_pct": 55.3,
+   "in_scale_pct": 71.0
+  },
+  {
+   "bar": 22,
+   "rms_db": -11.7,
+   "peak_db": -2.0,
+   "top_pcs": [
+    "G",
+    "D",
+    "A#",
+    "F"
+   ],
+   "dissonance": 0.1102,
+   "chord": "Gm",
+   "in_chord_pct": 47.3,
+   "in_scale_pct": 73.3
+  },
+  {
+   "bar": 23,
+   "rms_db": -11.6,
+   "peak_db": -1.8,
+   "top_pcs": [
+    "C#",
+    "A",
+    "E",
+    "G"
+   ],
+   "dissonance": 0.119,
+   "chord": "A",
+   "in_chord_pct": 49.6,
+   "in_scale_pct": 83.0
+  },
+  {
+   "bar": 24,
+   "rms_db": -11.1,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "D",
+    "F",
+    "A",
+    "F#"
+   ],
+   "dissonance": 0.1075,
+   "chord": "Dm",
+   "in_chord_pct": 51.2,
+   "in_scale_pct": 74.2
+  },
+  {
+   "bar": 25,
+   "rms_db": -11.3,
+   "peak_db": -1.8,
+   "top_pcs": [
+    "D",
+    "A#",
+    "F",
+    "G#"
+   ],
+   "dissonance": 0.1172,
+   "chord": "A#",
+   "in_chord_pct": 51.4,
+   "in_scale_pct": 66.9
+  },
+  {
+   "bar": 26,
+   "rms_db": -11.3,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "F",
+    "A",
+    "C",
+    "D#"
+   ],
+   "dissonance": 0.0923,
+   "chord": "F",
+   "in_chord_pct": 54.5,
+   "in_scale_pct": 75.7
+  },
+  {
+   "bar": 27,
+   "rms_db": -11.3,
+   "peak_db": -2.0,
+   "top_pcs": [
+    "E",
+    "C",
+    "G",
+    "F"
+   ],
+   "dissonance": 0.1071,
+   "chord": "C",
+   "in_chord_pct": 50.7,
+   "in_scale_pct": 78.4
+  },
+  {
+   "bar": 28,
+   "rms_db": -11.2,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "G",
+    "D",
+    "A#",
+    "F"
+   ],
+   "dissonance": 0.1067,
+   "chord": "Gm",
+   "in_chord_pct": 45.6,
+   "in_scale_pct": 75.5
+  },
+  {
+   "bar": 29,
+   "rms_db": -11.3,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "C#",
+    "A",
+    "E",
+    "G"
+   ],
+   "dissonance": 0.1182,
+   "chord": "A",
+   "in_chord_pct": 53.7,
+   "in_scale_pct": 88.6
+  },
+  {
+   "bar": 30,
+   "rms_db": -11.2,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "D",
+    "F#",
+    "F",
+    "A"
+   ],
+   "dissonance": 0.1097,
+   "chord": "Dm",
+   "in_chord_pct": 46.8,
+   "in_scale_pct": 68.2
+  },
+  {
+   "bar": 31,
+   "rms_db": -13.1,
+   "peak_db": -2.0,
+   "top_pcs": [
+    "F#",
+    "D",
+    "A#",
+    "F"
+   ],
+   "dissonance": 0.1138,
+   "chord": "Dm",
+   "in_chord_pct": 31.9,
+   "in_scale_pct": 60.9
+  },
+  {
+   "bar": 32,
+   "rms_db": -11.0,
+   "peak_db": -1.2,
+   "top_pcs": [
+    "A#",
+    "G#",
+    "B",
+    "F"
+   ],
+   "dissonance": 0.104,
+   "chord": "A#",
+   "in_chord_pct": 40.4,
+   "in_scale_pct": 58.5
+  },
+  {
+   "bar": 33,
+   "rms_db": -11.1,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "C",
+    "A#",
+    "E",
+    "G"
+   ],
+   "dissonance": 0.0961,
+   "chord": "C",
+   "in_chord_pct": 43.3,
+   "in_scale_pct": 76.3
+  },
+  {
+   "bar": 34,
+   "rms_db": -11.1,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "A",
+    "C",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0992,
+   "chord": "Am",
+   "in_chord_pct": 43.8,
+   "in_scale_pct": 75.9
+  },
+  {
+   "bar": 35,
+   "rms_db": -11.2,
+   "peak_db": -1.6,
+   "top_pcs": [
+    "D",
+    "F",
+    "A#",
+    "F#"
+   ],
+   "dissonance": 0.1038,
+   "chord": "Dm",
+   "in_chord_pct": 40.4,
+   "in_scale_pct": 68.8
+  },
+  {
+   "bar": 36,
+   "rms_db": -11.2,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "A#",
+    "D",
+    "F",
+    "G#"
+   ],
+   "dissonance": 0.1013,
+   "chord": "A#",
+   "in_chord_pct": 45.7,
+   "in_scale_pct": 62.0
+  },
+  {
+   "bar": 37,
+   "rms_db": -11.1,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "C",
+    "E",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0926,
+   "chord": "C",
+   "in_chord_pct": 44.1,
+   "in_scale_pct": 73.0
+  },
+  {
+   "bar": 38,
+   "rms_db": -11.3,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "A",
+    "F",
+    "C",
+    "C#"
+   ],
+   "dissonance": 0.0839,
+   "chord": "F",
+   "in_chord_pct": 46.6,
+   "in_scale_pct": 64.7
+  },
+  {
+   "bar": 39,
+   "rms_db": -11.1,
+   "peak_db": -2.0,
+   "top_pcs": [
+    "A",
+    "C#",
+    "G",
+    "E"
+   ],
+   "dissonance": 0.0987,
+   "chord": "A",
+   "in_chord_pct": 41.2,
+   "in_scale_pct": 77.2
+  },
+  {
+   "bar": 40,
+   "rms_db": -16.2,
+   "peak_db": -3.0,
+   "top_pcs": [
+    "F",
+    "C",
+    "D",
+    "A"
+   ],
+   "dissonance": 0.0605,
+   "chord": "Dm",
+   "in_chord_pct": 34.0,
+   "in_scale_pct": 62.4
+  },
+  {
+   "bar": 41,
+   "rms_db": -17.1,
+   "peak_db": -4.0,
+   "top_pcs": [
+    "G",
+    "F",
+    "D",
+    "A#"
+   ],
+   "dissonance": 0.0687,
+   "chord": "Gm",
+   "in_chord_pct": 42.2,
+   "in_scale_pct": 72.9
+  },
+  {
+   "bar": 42,
+   "rms_db": -16.7,
+   "peak_db": -4.7,
+   "top_pcs": [
+    "E",
+    "C",
+    "A#",
+    "G"
+   ],
+   "dissonance": 0.0692,
+   "chord": "C",
+   "in_chord_pct": 42.6,
+   "in_scale_pct": 74.2
+  },
+  {
+   "bar": 43,
+   "rms_db": -16.8,
+   "peak_db": -5.1,
+   "top_pcs": [
+    "A",
+    "F",
+    "E",
+    "G#"
+   ],
+   "dissonance": 0.0671,
+   "chord": "F",
+   "in_chord_pct": 44.5,
+   "in_scale_pct": 72.9
+  },
+  {
+   "bar": 44,
+   "rms_db": -16.5,
+   "peak_db": -4.0,
+   "top_pcs": [
+    "D",
+    "A#",
+    "F",
+    "A"
+   ],
+   "dissonance": 0.0698,
+   "chord": "A#",
+   "in_chord_pct": 45.0,
+   "in_scale_pct": 70.0
+  },
+  {
+   "bar": 45,
+   "rms_db": -16.5,
+   "peak_db": -4.5,
+   "top_pcs": [
+    "D",
+    "E",
+    "G#",
+    "A#"
+   ],
+   "dissonance": 0.0736,
+   "chord": "Edim",
+   "in_chord_pct": 38.5,
+   "in_scale_pct": 70.5
+  },
+  {
+   "bar": 46,
+   "rms_db": -17.0,
+   "peak_db": -3.6,
+   "top_pcs": [
+    "A",
+    "C#",
+    "G",
+    "E"
+   ],
+   "dissonance": 0.0756,
+   "chord": "A",
+   "in_chord_pct": 40.8,
+   "in_scale_pct": 77.8
+  },
+  {
+   "bar": 47,
+   "rms_db": -16.1,
+   "peak_db": -4.1,
+   "top_pcs": [
+    "A",
+    "G",
+    "A#",
+    "C#"
+   ],
+   "dissonance": 0.079,
+   "chord": "A",
+   "in_chord_pct": 31.2,
+   "in_scale_pct": 65.6
+  },
+  {
+   "bar": 48,
+   "rms_db": -10.8,
+   "peak_db": -1.4,
+   "top_pcs": [
+    "C",
+    "A#",
+    "G",
+    "E"
+   ],
+   "dissonance": 0.0962,
+   "chord": "C",
+   "in_chord_pct": 38.4,
+   "in_scale_pct": 61.6
+  },
+  {
+   "bar": 49,
+   "rms_db": -10.9,
+   "peak_db": -1.3,
+   "top_pcs": [
+    "A",
+    "F#",
+    "D",
+    "C"
+   ],
+   "dissonance": 0.0833,
+   "chord": "D",
+   "in_chord_pct": 43.9,
+   "in_scale_pct": 72.8
+  },
+  {
+   "bar": 50,
+   "rms_db": -11.0,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "B",
+    "D",
+    "A",
+    "D#"
+   ],
+   "dissonance": 0.0893,
+   "chord": "Bm",
+   "in_chord_pct": 43.4,
+   "in_scale_pct": 73.5
+  },
+  {
+   "bar": 51,
+   "rms_db": -10.9,
+   "peak_db": -1.4,
+   "top_pcs": [
+    "E",
+    "G",
+    "G#",
+    "F"
+   ],
+   "dissonance": 0.0967,
+   "chord": "Em",
+   "in_chord_pct": 41.7,
+   "in_scale_pct": 66.1
+  },
+  {
+   "bar": 52,
+   "rms_db": -11.1,
+   "peak_db": -1.7,
+   "top_pcs": [
+    "C",
+    "G",
+    "E",
+    "A#"
+   ],
+   "dissonance": 0.0915,
+   "chord": "C",
+   "in_chord_pct": 45.4,
+   "in_scale_pct": 62.1
+  },
+  {
+   "bar": 53,
+   "rms_db": -10.9,
+   "peak_db": -1.4,
+   "top_pcs": [
+    "A",
+    "D",
+    "F#",
+    "A#"
+   ],
+   "dissonance": 0.0836,
+   "chord": "D",
+   "in_chord_pct": 43.6,
+   "in_scale_pct": 71.1
+  },
+  {
+   "bar": 54,
+   "rms_db": -10.9,
+   "peak_db": -1.5,
+   "top_pcs": [
+    "B",
+    "G",
+    "D",
+    "D#"
+   ],
+   "dissonance": 0.0777,
+   "chord": "G",
+   "in_chord_pct": 45.9,
+   "in_scale_pct": 64.2
+  },
+  {
+   "bar": 55,
+   "rms_db": -11.0,
+   "peak_db": -1.4,
+   "top_pcs": [
+    "B",
+    "D#",
+    "A",
+    "G"
+   ],
+   "dissonance": 0.0881,
+   "chord": "B",
+   "in_chord_pct": 45.2,
+   "in_scale_pct": 80.9
+  },
+  {
+   "bar": 56,
+   "rms_db": -10.1,
+   "peak_db": -0.9,
+   "top_pcs": [
+    "E",
+    "C",
+    "A#",
+    "G"
+   ],
+   "dissonance": 0.0778,
+   "chord": "C",
+   "in_chord_pct": 39.9,
+   "in_scale_pct": 62.7
+  },
+  {
+   "bar": 57,
+   "rms_db": -10.5,
+   "peak_db": -1.3,
+   "top_pcs": [
+    "F#",
+    "A",
+    "D",
+    "A#"
+   ],
+   "dissonance": 0.0753,
+   "chord": "D",
+   "in_chord_pct": 44.7,
+   "in_scale_pct": 71.6
+  },
+  {
+   "bar": 58,
+   "rms_db": -10.4,
+   "peak_db": -1.3,
+   "top_pcs": [
+    "B",
+    "D",
+    "A",
+    "D#"
+   ],
+   "dissonance": 0.0725,
+   "chord": "Bm",
+   "in_chord_pct": 43.4,
+   "in_scale_pct": 72.4
+  },
+  {
+   "bar": 59,
+   "rms_db": -10.4,
+   "peak_db": -1.2,
+   "top_pcs": [
+    "E",
+    "G",
+    "A#",
+    "B"
+   ],
+   "dissonance": 0.0835,
+   "chord": "Em",
+   "in_chord_pct": 40.8,
+   "in_scale_pct": 61.7
+  },
+  {
+   "bar": 60,
+   "rms_db": -10.2,
+   "peak_db": -1.1,
+   "top_pcs": [
+    "E",
+    "C",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0747,
+   "chord": "C",
+   "in_chord_pct": 45.3,
+   "in_scale_pct": 65.1
+  },
+  {
+   "bar": 61,
+   "rms_db": -10.4,
+   "peak_db": -1.2,
+   "top_pcs": [
+    "F#",
+    "A",
+    "A#",
+    "D"
+   ],
+   "dissonance": 0.0723,
+   "chord": "D",
+   "in_chord_pct": 45.1,
+   "in_scale_pct": 73.0
+  },
+  {
+   "bar": 62,
+   "rms_db": -10.5,
+   "peak_db": -0.9,
+   "top_pcs": [
+    "D#",
+    "B",
+    "F#",
+    "A"
+   ],
+   "dissonance": 0.0765,
+   "chord": "B",
+   "in_chord_pct": 55.1,
+   "in_scale_pct": 85.1
+  },
+  {
+   "bar": 63,
+   "rms_db": -10.9,
+   "peak_db": -1.0,
+   "top_pcs": [
+    "E",
+    "G",
+    "B",
+    "F"
+   ],
+   "dissonance": 0.0846,
+   "chord": "Em",
+   "in_chord_pct": 40.8,
+   "in_scale_pct": 63.1
+  },
+  {
+   "bar": 64,
+   "rms_db": -15.3,
+   "peak_db": -2.6,
+   "top_pcs": [
+    "E",
+    "C",
+    "G#",
+    "A#"
+   ],
+   "dissonance": 0.0515,
+   "chord": "C",
+   "in_chord_pct": 37.4,
+   "in_scale_pct": 62.3
+  },
+  {
+   "bar": 65,
+   "rms_db": -16.0,
+   "peak_db": -3.3,
+   "top_pcs": [
+    "F#",
+    "D",
+    "A",
+    "A#"
+   ],
+   "dissonance": 0.0494,
+   "chord": "D",
+   "in_chord_pct": 44.6,
+   "in_scale_pct": 69.8
+  },
+  {
+   "bar": 66,
+   "rms_db": -16.2,
+   "peak_db": -4.2,
+   "top_pcs": [
+    "E",
+    "G#",
+    "B",
+    "G"
+   ],
+   "dissonance": 0.0531,
+   "chord": "Em",
+   "in_chord_pct": 38.2,
+   "in_scale_pct": 61.9
+  },
+  {
+   "bar": 67,
+   "rms_db": -18.2,
+   "peak_db": -4.9,
+   "top_pcs": [
+    "E",
+    "G#",
+    "G",
+    "B"
+   ],
+   "dissonance": 0.0554,
+   "chord": "Em",
+   "in_chord_pct": 46.9,
+   "in_scale_pct": 63.8
+  },
+  {
+   "bar": 68,
+   "rms_db": -16.8,
+   "peak_db": -4.0,
+   "top_pcs": [
+    "E",
+    "C",
+    "G",
+    "G#"
+   ],
+   "dissonance": 0.0492,
+   "chord": "C",
+   "in_chord_pct": 50.4,
+   "in_scale_pct": 70.8
+  },
+  {
+   "bar": 69,
+   "rms_db": -17.7,
+   "peak_db": -4.8,
+   "top_pcs": [
+    "F#",
+    "D",
+    "A",
+    "A#"
+   ],
+   "dissonance": 0.0559,
+   "chord": "D",
+   "in_chord_pct": 47.5,
+   "in_scale_pct": 71.6
+  },
+  {
+   "bar": 70,
+   "rms_db": -17.3,
+   "peak_db": -5.3,
+   "top_pcs": [
+    "G#",
+    "E",
+    "D#",
+    "A"
+   ],
+   "dissonance": 0.0433,
+   "chord": "E",
+   "in_chord_pct": 44.5,
+   "in_scale_pct": 77.0
+  },
+  {
+   "bar": 71,
+   "rms_db": -19.3,
+   "peak_db": -5.2,
+   "top_pcs": [
+    "E",
+    "G#",
+    "B",
+    "D#"
+   ],
+   "dissonance": 0.0517,
+   "chord": "E",
+   "in_chord_pct": 59.2,
+   "in_scale_pct": 79.3
+  },
+  {
+   "bar": 72,
+   "rms_db": -22.9,
+   "peak_db": -8.2,
+   "top_pcs": [
+    "E",
+    "G#",
+    "D#",
+    "B"
+   ],
+   "dissonance": 0.0739
+  },
+  {
+   "bar": 73,
+   "rms_db": -42.0,
+   "peak_db": -22.9,
+   "top_pcs": [
+    "E",
+    "G#",
+    "B",
+    "C#"
+   ],
+   "dissonance": 0.0805
+  }
+ ],
+ "section_keys": [
+  {
+   "section": 0,
+   "key": "D minor",
+   "r": 0.808,
+   "expected": "D minor"
+  },
+  {
+   "section": 1,
+   "key": "D minor",
+   "r": 0.801,
+   "expected": "D minor"
+  },
+  {
+   "section": 2,
+   "key": "D minor",
+   "r": 0.937,
+   "expected": "D minor"
+  },
+  {
+   "section": 3,
+   "key": "D minor",
+   "r": 0.958,
+   "expected": "D minor"
+  },
+  {
+   "section": 4,
+   "key": "F major",
+   "r": 0.802,
+   "expected": "D minor"
+  },
+  {
+   "section": 5,
+   "key": "D minor",
+   "r": 0.712,
+   "expected": "D minor"
+  },
+  {
+   "section": 6,
+   "key": "G major",
+   "r": 0.58,
+   "expected": "E minor"
+  },
+  {
+   "section": 7,
+   "key": "E minor",
+   "r": 0.564,
+   "expected": "E minor"
+  },
+  {
+   "section": 8,
+   "key": "E major",
+   "r": 0.646,
+   "expected": "E minor"
+  },
+  {
+   "section": 9,
+   "key": "E major",
+   "r": 0.773
+  }
+ ],
+ "bar_rms_db_min_max": [
+  -42.0,
+  -10.1
+ ],
+ "most_dissonant_bars": [
+  [
+   9,
+   0.1275
+  ],
+  [
+   17,
+   0.1257
+  ],
+  [
+   20,
+   0.1248
+  ],
+  [
+   21,
+   0.1248
+  ],
+  [
+   13,
+   0.1231
+  ]
+ ],
+ "mean_dissonance": 0.0855,
+ "mean_in_chord_pct": 46.4,
+ "min_in_chord_pct": 31.2,
+ "mean_in_scale_pct": 71.1,
+ "min_in_scale_pct": 58.5
+}

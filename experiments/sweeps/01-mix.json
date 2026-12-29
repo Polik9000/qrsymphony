@@ -1,0 +1,15 @@
+{
+  "base": "src/song.js",
+  "variants": {
+    "reverb-wet-.12": [["+ echoOutL + wetL * .2)", "+ echoOutL + wetL * .12)"], ["+ echoOutR + wetR * .2)", "+ echoOutR + wetR * .12)"]],
+    "reverb-wet-.3": [["+ echoOutL + wetL * .2)", "+ echoOutL + wetL * .3)"], ["+ echoOutR + wetR * .2)", "+ echoOutR + wetR * .3)"]],
+    "lead-darker": [["min(.9, .13 + f * 30)", "min(.9, .1 + f * 19)"]],
+    "lead-brighter": [["min(.9, .13 + f * 30)", "min(.9, .2 + f * 45)"]],
+    "kick-softer": [["kick * .72 + bass * .36", "kick * .55 + bass * .36"]],
+    "hats-louder": [["hiss * hatEnv * .7", "hiss * hatEnv * 1.1"]],
+    "pad-louder": [["const padGain = (.04 + .025 * bright) * duck;", "const padGain = (.06 + .04 * bright) * duck;"]],
+    "lead-quieter": [["lead * (.07 + .05 * bright)", "lead * (.045 + .035 * bright)"]],
+    "no-sidechain": [["const duck = 1 - .7 * pump;", "const duck = 1;"]],
+    "echo-less": [["echoL[e] = tone * .5 + bellL * .1 + echoOutR * .45; echoR[e] = bellR * .1 + echoOutL * .45;", "echoL[e] = tone * .25 + bellL * .05 + echoOutR * .35; echoR[e] = bellR * .05 + echoOutL * .35;"]]
+  }
+}

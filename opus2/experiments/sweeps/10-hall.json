@@ -1,0 +1,43 @@
+{
+ "score": "src/scores/allegro.py",
+ "show": [
+  "keyboard",
+  "strings",
+  "organ",
+  "synth",
+  "classical",
+  "electronic"
+ ],
+ "variants": {
+  "drier": [
+   [
+    "L[k] = tanh(dryL + wetL * .16); R[k] = tanh(dryR + wetR * .16);",
+    "L[k] = tanh(dryL + wetL * .09); R[k] = tanh(dryR + wetR * .09);"
+   ]
+  ],
+  "wetter": [
+   [
+    "L[k] = tanh(dryL + wetL * .16); R[k] = tanh(dryR + wetR * .16);",
+    "L[k] = tanh(dryL + wetL * .26); R[k] = tanh(dryR + wetR * .26);"
+   ]
+  ],
+  "longer-decay": [
+   [
+    "line[j][i % HALL[j]] = damp[j] * .9 + (j & 1 ? dryR : dryL) * .5;",
+    "line[j][i % HALL[j]] = damp[j] * .93 + (j & 1 ? dryR : dryL) * .4;"
+   ]
+  ],
+  "shorter-decay": [
+   [
+    "line[j][i % HALL[j]] = damp[j] * .9 + (j & 1 ? dryR : dryL) * .5;",
+    "line[j][i % HALL[j]] = damp[j] * .85 + (j & 1 ? dryR : dryL) * .6;"
+   ]
+  ],
+  "darker-hall": [
+   [
+    "damp[j] += .35 * (tap[j] - sum / 4 - damp[j]);",
+    "damp[j] += .22 * (tap[j] - sum / 4 - damp[j]);"
+   ]
+  ]
+ }
+}

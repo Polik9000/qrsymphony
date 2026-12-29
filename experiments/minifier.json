@@ -1,0 +1,60 @@
+{
+ "results": [
+  {
+   "name": "terser (project default)",
+   "min": 4570,
+   "deflate": 2646
+  },
+  {
+   "name": "terser, no function inlining",
+   "min": 4574,
+   "deflate": 2647
+  },
+  {
+   "name": "terser, no reduce_vars",
+   "min": 4687,
+   "deflate": 2701
+  },
+  {
+   "name": "terser, no sequences/join_vars",
+   "min": 4808,
+   "deflate": 2694
+  },
+  {
+   "name": "terser, no collapse_vars",
+   "min": 4582,
+   "deflate": 2650
+  },
+  {
+   "name": "terser, compress off (mangle only)",
+   "min": 5058,
+   "deflate": 2781
+  },
+  {
+   "name": "terser, passes=1",
+   "min": 4570,
+   "deflate": 2646
+  },
+  {
+   "name": "esbuild",
+   "min": 5025,
+   "deflate": 2872
+  },
+  {
+   "name": "esbuild -> terser",
+   "min": 4569,
+   "deflate": 2642
+  }
+ ],
+ "naming": {
+  "proxyBefore": 2734,
+  "proxyAfter": 2725,
+  "deflate": 2636,
+  "order": "abctefghjoklmnrpqDsdYiwxyQATCvE_GHZJKLMNOPzRSBUVWXuI$F"
+ },
+ "best": {
+  "name": "identifier-order search (400 tries)",
+  "min": 4569,
+  "deflate": 2636
+ }
+}

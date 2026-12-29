@@ -1,0 +1,285 @@
+{
+ "url_bytes": 6568,
+ "reference_frames": 6819840,
+ "reference_seconds": 142.08,
+ "playwright_firefox": {
+  "browser": "firefox 155.0",
+  "load_ms": 425,
+  "offline": true,
+  "engine": "playwright-firefox",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "QR Symphony",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.77,
+   "clock_advance_in_1s": 1.069
+  },
+  "analyser_rms": {
+   "min": 0.04115,
+   "max": 0.09776,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 74,
+   "max_schedule_error_s": 1.2434497875801753e-14,
+   "first_start_s": 0.1,
+   "total_audio_s": 142.08,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 5689,
+   "realtime_factor": 25.0
+  },
+  "vs_node_reference": {
+   "frames_browser": 6819840,
+   "frames_reference": 6819840,
+   "max_abs_diff": 5.960464477539063e-08,
+   "mean_abs_diff": 6.021998462866269e-10,
+   "correlation": 0.999999999999993,
+   "bit_identical": false
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "full_playback": {
+   "returned_to_PLAY_by_itself": true,
+   "wall_seconds": 142.1,
+   "expected_seconds": 142.08,
+   "chunks_second_run": 74,
+   "final_states": [
+    "closed",
+    "closed"
+   ],
+   "final_label": "\u25b6 PLAY"
+  },
+  "page_errors": [],
+  "network_requests": [],
+  "all_requests_seen": 0
+ },
+ "stock_firefox": {
+  "browser": "Mozilla Firefox 160.0 (build 20261104181552), geckodriver 0.37.1",
+  "address_bar": {
+   "head": "data:text/html,<svg/onload=for(n=BigInt(",
+   "len": 6568,
+   "offline": true,
+   "same": true
+  },
+  "opened_via": "address bar: clipboard paste + Enter",
+  "location_is_exact_url": true,
+  "location_length": 6568,
+  "secure_context": false,
+  "navigator_online": false,
+  "autoplay_policy_probe": {
+   "state_without_gesture_after_1s": "suspended"
+  },
+  "engine": "stock-firefox",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "QR Symphony",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.17,
+   "clock_advance_in_1s": 1.029
+  },
+  "analyser_rms": {
+   "min": 0.04328,
+   "max": 0.10638,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 74,
+   "max_schedule_error_s": 1.5987211554602254e-14,
+   "first_start_s": 0.1,
+   "total_audio_s": 142.08,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 5555,
+   "realtime_factor": 25.6
+  },
+  "vs_node_reference": {
+   "frames_browser": 6819840,
+   "frames_reference": 6819840,
+   "max_abs_diff": 5.960464477539063e-08,
+   "mean_abs_diff": 6.021998462866269e-10,
+   "correlation": 0.999999999999993,
+   "bit_identical": false
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "full_playback": {
+   "returned_to_PLAY_by_itself": true,
+   "wall_seconds": 142.8,
+   "expected_seconds": 142.08,
+   "chunks_second_run": 74,
+   "final_states": [
+    "closed",
+    "closed"
+   ],
+   "final_label": "\u25b6 PLAY"
+  },
+  "resource_entries": 0
+ },
+ "playwright_chromium": {
+  "browser": "chromium 153.0.8010.12",
+  "load_ms": 115,
+  "offline": true,
+  "engine": "playwright-chromium",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "QR Symphony",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.0,
+   "clock_advance_in_1s": 1.011
+  },
+  "analyser_rms": {
+   "min": 0.04364,
+   "max": 0.09053,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 74,
+   "max_schedule_error_s": 1.2434497875801753e-14,
+   "first_start_s": 0.1,
+   "total_audio_s": 142.08,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 8861.3,
+   "realtime_factor": 16.0
+  },
+  "vs_node_reference": {
+   "frames_browser": 6819840,
+   "frames_reference": 6819840,
+   "max_abs_diff": 5.960464477539063e-08,
+   "mean_abs_diff": 5.746853229951452e-10,
+   "correlation": 0.9999999999999915,
+   "bit_identical": false
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "page_errors": [],
+  "network_requests": [],
+  "all_requests_seen": 0
+ },
+ "chrome_stable": {
+  "browser": "chromium 157.0.8103.51",
+  "load_ms": 95,
+  "offline": true,
+  "engine": "playwright-chromium-chrome",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "QR Symphony",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.14,
+   "clock_advance_in_1s": 1.029
+  },
+  "analyser_rms": {
+   "min": 0.04795,
+   "max": 0.1115,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 74,
+   "max_schedule_error_s": 1.2434497875801753e-14,
+   "first_start_s": 0.1,
+   "total_audio_s": 142.08,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 8929.5,
+   "realtime_factor": 15.9
+  },
+  "vs_node_reference": {
+   "frames_browser": 6819840,
+   "frames_reference": 6819840,
+   "max_abs_diff": 5.960464477539063e-08,
+   "mean_abs_diff": 5.746853229951452e-10,
+   "correlation": 0.9999999999999915,
+   "bit_identical": false
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "page_errors": [],
+  "network_requests": [],
+  "all_requests_seen": 0
+ }
+}

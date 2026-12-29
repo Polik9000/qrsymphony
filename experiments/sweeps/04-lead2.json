@@ -1,0 +1,13 @@
+{
+  "base": "src/song.js",
+  "variants": {
+    "tri": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2.4 * (2 * Math.abs(2 * lp1 - 1) - 1) + 1.2 * (2 * Math.abs(2 * lp2 - 1) - 1);"]],
+    "tri-3dB": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.7 * (2 * Math.abs(2 * lp1 - 1) - 1) + .85 * (2 * Math.abs(2 * lp2 - 1) - 1);"]],
+    "tri-6dB": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.2 * (2 * Math.abs(2 * lp1 - 1) - 1) + .6 * (2 * Math.abs(2 * lp2 - 1) - 1);"]],
+    "tri+saw*bright": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2 * (2 * Math.abs(2 * lp1 - 1) - 1) + (2 * Math.abs(2 * lp2 - 1) - 1) + bright * bright * (saw(lp3, f) + saw(lp2, f));"]],
+    "fm-bright-driven": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.5 * (sin(TAU * lp1 + (.4 + 1.2 * bright) * sin(TAU * lp1)) + sin(TAU * lp2 + (.4 + 1.2 * bright) * sin(TAU * lp2)));"]],
+    "fm-fifth": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 1.5 * (sin(TAU * lp1 + .9 * sin(TAU * 2 * lp1)) + sin(TAU * lp2 + .9 * sin(TAU * 2 * lp2)));"]],
+    "tri-octave-layer": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2 * (2 * Math.abs(2 * lp1 - 1) - 1) + (2 * Math.abs(2 * lp2 - 1) - 1) + .5 * sin(TAU * 2 * lp1);"]],
+    "tri-softclip": [["let lead = saw(lp1, f) + saw(lp2, f) + saw(lp3, f);", "let lead = 2.4 * tanh(2 * (2 * Math.abs(2 * lp1 - 1) - 1)) + 1.2 * (2 * Math.abs(2 * lp2 - 1) - 1);"]]
+  }
+}

@@ -1,0 +1,285 @@
+{
+ "url_bytes": 6688,
+ "reference_frames": 6619136,
+ "reference_seconds": 137.89866666666666,
+ "playwright_firefox": {
+  "browser": "firefox 155.0",
+  "load_ms": 398,
+  "offline": true,
+  "engine": "playwright-firefox",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "Allegro in G",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.9,
+   "clock_advance_in_1s": 1.048
+  },
+  "analyser_rms": {
+   "min": 0.03613,
+   "max": 0.10304,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 101,
+   "max_schedule_error_s": 8.215650382226158e-15,
+   "first_start_s": 0.1,
+   "total_audio_s": 137.8987,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 5407,
+   "realtime_factor": 25.5
+  },
+  "vs_node_reference": {
+   "frames_browser": 6619136,
+   "frames_reference": 6619136,
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "correlation": 1.0,
+   "bit_identical": true
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "full_playback": {
+   "returned_to_PLAY_by_itself": true,
+   "wall_seconds": 138.2,
+   "expected_seconds": 137.89866666666666,
+   "chunks_second_run": 101,
+   "final_states": [
+    "closed",
+    "closed"
+   ],
+   "final_label": "\u25b6 PLAY"
+  },
+  "page_errors": [],
+  "network_requests": [],
+  "all_requests_seen": 0
+ },
+ "stock_firefox": {
+  "browser": "Mozilla Firefox 160.0 (build 20261104181552), geckodriver 0.37.1",
+  "address_bar": {
+   "head": "data:text/html,<svg/onload=for(n=BigInt(",
+   "len": 6688,
+   "offline": true,
+   "same": true
+  },
+  "opened_via": "address bar: clipboard paste + Enter",
+  "location_is_exact_url": true,
+  "location_length": 6688,
+  "secure_context": false,
+  "navigator_online": false,
+  "autoplay_policy_probe": {
+   "state_without_gesture_after_1s": "suspended"
+  },
+  "engine": "stock-firefox",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "Allegro in G",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.37,
+   "clock_advance_in_1s": 1.008
+  },
+  "analyser_rms": {
+   "min": 0.04724,
+   "max": 0.11547,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 101,
+   "max_schedule_error_s": 3.441691376337985e-14,
+   "first_start_s": 0.1,
+   "total_audio_s": 137.8987,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 4850,
+   "realtime_factor": 28.4
+  },
+  "vs_node_reference": {
+   "frames_browser": 6619136,
+   "frames_reference": 6619136,
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "correlation": 1.0,
+   "bit_identical": true
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "full_playback": {
+   "returned_to_PLAY_by_itself": true,
+   "wall_seconds": 137.9,
+   "expected_seconds": 137.89866666666666,
+   "chunks_second_run": 101,
+   "final_states": [
+    "closed",
+    "closed"
+   ],
+   "final_label": "\u25b6 PLAY"
+  },
+  "resource_entries": 0
+ },
+ "playwright_chromium": {
+  "browser": "chromium 153.0.8010.12",
+  "load_ms": 81,
+  "offline": true,
+  "engine": "playwright-chromium",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "Allegro in G",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.17,
+   "clock_advance_in_1s": 1.072
+  },
+  "analyser_rms": {
+   "min": 0.04404,
+   "max": 0.12311,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 101,
+   "max_schedule_error_s": 8.215650382226158e-15,
+   "first_start_s": 0.1,
+   "total_audio_s": 137.8987,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 13321.7,
+   "realtime_factor": 10.4
+  },
+  "vs_node_reference": {
+   "frames_browser": 6619136,
+   "frames_reference": 6619136,
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "correlation": 1.0,
+   "bit_identical": true
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "page_errors": [],
+  "network_requests": [],
+  "all_requests_seen": 0
+ },
+ "chrome_stable": {
+  "browser": "chromium 157.0.8103.51",
+  "load_ms": 151,
+  "offline": true,
+  "engine": "playwright-chromium-chrome",
+  "before_click": {
+   "label": "\u25b6 PLAY",
+   "title": "Allegro in G",
+   "audio_contexts": 0,
+   "scheduled": 0
+  },
+  "after_click": {
+   "label": "\u25a0 STOP",
+   "state": "running",
+   "context_rate": 48000,
+   "seconds_until_running": 0.0,
+   "clock_advance_in_1s": 1.091
+  },
+  "analyser_rms": {
+   "min": 0.05002,
+   "max": 0.10232,
+   "non_silent": true
+  },
+  "schedule": {
+   "chunks": 101,
+   "max_schedule_error_s": 8.215650382226158e-15,
+   "first_start_s": 0.1,
+   "total_audio_s": 137.8987,
+   "buffer_rate": 48000,
+   "channels": 2
+  },
+  "render_ahead": {
+   "wall_ms_to_render_all": 12424.7,
+   "realtime_factor": 11.1
+  },
+  "vs_node_reference": {
+   "frames_browser": 6619136,
+   "frames_reference": 6619136,
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "correlation": 1.0,
+   "bit_identical": true
+  },
+  "stop": {
+   "label": "\u25b6 PLAY",
+   "states": [
+    "closed"
+   ],
+   "scheduled_after_stop": 0
+  },
+  "replay": {
+   "label": "\u25a0 STOP",
+   "states": [
+    "closed",
+    "running"
+   ],
+   "first_chunk_identical_to_first_run": true
+  },
+  "page_errors": [],
+  "network_requests": [],
+  "all_requests_seen": 0
+ }
+}

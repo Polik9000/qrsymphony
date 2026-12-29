@@ -1,0 +1,63 @@
+{
+ "png_size": [
+  1480,
+  1480
+ ],
+ "png_mode": "L",
+ "from_image": {
+  "ecc": "L",
+  "mask": 7,
+  "bch_ok": true,
+  "version": 40,
+  "modules": 177,
+  "module_px": 8.0,
+  "quiet_zone_px": [
+   32,
+   32
+  ],
+  "quiet_zone_modules": 4.0
+ },
+ "decoders": {
+  "zxing-cpp": {
+   "decoded": true,
+   "identical_to_url": true,
+   "ec_level": "L",
+   "extra": "{'DataMask': 7, 'UEC': 1.0, 'Version': '40', 'ECLevel': 'L'}"
+  },
+  "opencv": {
+   "decoded": true,
+   "identical_to_url": true
+  },
+  "jsqr": {
+   "decoded": true,
+   "identical_to_url": true,
+   "version": 40,
+   "chunks": [
+    {
+     "type": "byte",
+     "length": 217
+    },
+    {
+     "type": "numeric",
+     "length": 6351
+    }
+   ]
+  },
+  "zxing-wasm": {
+   "decoded": true,
+   "identical_to_url": true,
+   "extra": "{\"DataMask\":7,\"UEC\":1.00,\"Version\":\"40\",\"ECLevel\":\"L\"}",
+   "version": "40"
+  }
+ },
+ "svg": {
+  "rasterised_px": [
+   1480,
+   1480
+  ],
+  "decoded": true,
+  "identical_to_url": true,
+  "same_modules_as_png": true
+ },
+ "all_identical": true
+}

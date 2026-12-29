@@ -1,0 +1,26 @@
+[
+ {
+  "part": 0,
+  "chars": 235,
+  "deflated_alone": 149,
+  "longest_literal_repeat": 16,
+  "first_at_bar": 2,
+  "again_at_bar": 44
+ },
+ {
+  "part": 1,
+  "chars": 385,
+  "deflated_alone": 177,
+  "longest_literal_repeat": 81,
+  "first_at_bar": 15,
+  "again_at_bar": 53
+ },
+ {
+  "part": 2,
+  "chars": 83,
+  "deflated_alone": 52,
+  "longest_literal_repeat": 10,
+  "first_at_bar": 1,
+  "again_at_bar": 20
+ }
+]

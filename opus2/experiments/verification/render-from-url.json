@@ -1,0 +1,30 @@
+{
+ "rate": 48000,
+ "contextRate": 48000,
+ "frames": 6619136,
+ "duration": 137.8987,
+ "chunks": 101,
+ "maxGapFrames": 0,
+ "overlaps": 0,
+ "renderMs": 16184,
+ "firstCallMs": 28,
+ "realtimeFactor": 8.5,
+ "peak": 0.73997,
+ "ui": {
+  "before": "<button style=\"position:fixed;inset:0;width:100%;background:#211;color:#fec;font:9vw serif\">\u25b6 PLAY",
+  "playing": "<button style=\"position:fixed;inset:0;width:100%;background:#211;color:#fec;font:9vw serif\">\u25a0 STOP",
+  "ended": "<button style=\"position:fixed;inset:0;width:100%;background:#211;color:#fec;font:9vw serif\">\u25b6 PLAY"
+ },
+ "title": "Allegro in G",
+ "log": [],
+ "replay": {
+  "scheduledAgain": 101,
+  "contexts": 2,
+  "states": [
+   "closed",
+   "running"
+  ]
+ },
+ "codeBytes": 4652,
+ "clippedSamples16": 0
+}

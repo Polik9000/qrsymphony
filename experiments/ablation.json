@@ -1,0 +1,149 @@
+{
+ "capacity_deflate_bytes": {
+  "v40-L": 2724,
+  "v40-M": 2104
+ },
+ "rows": [
+  {
+   "variant": "FINAL (nothing removed)",
+   "min": 4569,
+   "deflate": 2642,
+   "saved": 0,
+   "fits_M": false,
+   "PQ": 8.314,
+   "CE": 7.179
+  },
+  {
+   "variant": "without reverb",
+   "min": 4179,
+   "deflate": 2479,
+   "saved": 163,
+   "fits_M": false
+  },
+  {
+   "variant": "without echo",
+   "min": 4442,
+   "deflate": 2589,
+   "saved": 53,
+   "fits_M": false
+  },
+  {
+   "variant": "without second voice",
+   "min": 4442,
+   "deflate": 2565,
+   "saved": 77,
+   "fits_M": false
+  },
+  {
+   "variant": "without build-ups (riser, snare roll, glitch, kick drop)",
+   "min": 4389,
+   "deflate": 2535,
+   "saved": 107,
+   "fits_M": false
+  },
+  {
+   "variant": "without bell doubling in the last finale",
+   "min": 4559,
+   "deflate": 2630,
+   "saved": 12,
+   "fits_M": false
+  },
+  {
+   "variant": "without pad filter wobble",
+   "min": 4559,
+   "deflate": 2624,
+   "saved": 18,
+   "fits_M": false
+  },
+  {
+   "variant": "without bass approach notes + octave bounce",
+   "min": 4480,
+   "deflate": 2599,
+   "saved": 43,
+   "fits_M": false
+  },
+  {
+   "variant": "without tab title",
+   "min": 4540,
+   "deflate": 2622,
+   "saved": 20,
+   "fits_M": false
+  },
+  {
+   "variant": "without arpeggio entering in the prelude",
+   "min": 4552,
+   "deflate": 2625,
+   "saved": 17,
+   "fits_M": false
+  },
+  {
+   "variant": "without uneven hi-hat ticks",
+   "min": 4554,
+   "deflate": 2626,
+   "saved": 16,
+   "fits_M": false
+  },
+  {
+   "variant": "without ritardando",
+   "min": 4552,
+   "deflate": 2627,
+   "saved": 15,
+   "fits_M": false
+  },
+  {
+   "variant": "without theme pickup notes",
+   "min": 4555,
+   "deflate": 2627,
+   "saved": 15,
+   "fits_M": false
+  },
+  {
+   "variant": "without breakdown melody (bell)",
+   "min": 4519,
+   "deflate": 2610,
+   "saved": 32,
+   "fits_M": false
+  },
+  {
+   "variant": "without coda melody (bell)",
+   "min": 4534,
+   "deflate": 2616,
+   "saved": 26,
+   "fits_M": false
+  },
+  {
+   "variant": "without stop / replay (play once only)",
+   "min": 4492,
+   "deflate": 2594,
+   "saved": 48,
+   "fits_M": false
+  },
+  {
+   "variant": "M-fit attempt 1: no reverb, 2nd voice, build-ups, doubling, wobble, bass motion, title, prelude arp, uneven hats, ritardando, pickup",
+   "min": 3675,
+   "deflate": 2188,
+   "saved": 454,
+   "fits_M": false,
+   "PQ": 8.354,
+   "CE": 7.068
+  },
+  {
+   "variant": "M-fit attempt 2: attempt 1 + no echo",
+   "min": 3548,
+   "deflate": 2135,
+   "saved": 507,
+   "fits_M": false,
+   "PQ": 8.347,
+   "CE": 7.017
+  },
+  {
+   "variant": "M-fit attempt 3: attempt 2 + no breakdown/coda melodies + no stop/replay",
+   "min": 3386,
+   "deflate": 2042,
+   "saved": 600,
+   "fits_M": true,
+   "PQ": 8.334,
+   "CE": 7.039
+  }
+ ]
+}

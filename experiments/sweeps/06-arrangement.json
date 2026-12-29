@@ -1,0 +1,14 @@
+{
+  "base": "src/song.js",
+  "variants": {
+    "fills": [["if (layers & CLAP && q % 8 == 4 || building && barInSection == 7)", "if (layers & CLAP && (q % 8 == 4 || barInSection == 7 && q > 12) || building && barInSection == 7)"]],
+    "bell-doubles-lead-finale2": [["if (layers & BELL && bell >= 0 && bell < 64) bellInc = inc(bell), bellEnv = bellIndex = 1;", "const ring = layers & BELL ? bell : layers & HARMONY ? lead : -1;\n        if (ring >= 0 && ring < 64) bellInc = inc(ring), bellEnv = bellIndex = 1;"]],
+    "bell-doubles-lead-finale1+2": [["if (layers & BELL && bell >= 0 && bell < 64) bellInc = inc(bell), bellEnv = bellIndex = 1;", "const ring = layers & BELL ? bell : section > 5 ? lead : -1;\n        if (ring >= 0 && ring < 64) bellInc = inc(ring), bellEnv = bellIndex = 1;"]],
+    "pad-lfo": [["padCut = .02 * 2 ** (5 * bright);", "padCut = .02 * 2 ** (5 * bright + .4 * sin(step / 9));"]],
+    "chime-per-bar-finale": [["if (layers & BELL && bell >= 0 && bell < 64) bellInc = inc(bell), bellEnv = bellIndex = 1;", "if (layers & BELL && bell >= 0 && bell < 64) bellInc = inc(bell), bellEnv = bellIndex = 1;\n        if (section > 5 && section < 8 && !q) bellInc = inc(28 + (root + 2) % 7), bellEnv = bellIndex = 1;"]],
+    "glitch-fill": [["const air = hiss * crashEnv * .4 + riser * .12;", "const air = hiss * crashEnv * .4 + riser * .12 + (rise > .5 ? ((i >> 3) * (i >> 8 | i >> 11) & 63) / 64 - .5 : 0) * .15;"]],
+    "all-three": [["if (layers & CLAP && q % 8 == 4 || building && barInSection == 7)", "if (layers & CLAP && (q % 8 == 4 || barInSection == 7 && q > 12) || building && barInSection == 7)"], ["if (layers & BELL && bell >= 0 && bell < 64) bellInc = inc(bell), bellEnv = bellIndex = 1;", "const ring = layers & BELL ? bell : layers & HARMONY ? lead : -1;\n        if (ring >= 0 && ring < 64) bellInc = inc(ring), bellEnv = bellIndex = 1;"], ["padCut = .02 * 2 ** (5 * bright);", "padCut = .02 * 2 ** (5 * bright + .4 * sin(step / 9));"]],
+    "lead-octave-up-finale2": [["const lead = (tri(lp1) + .5 * tri(lp2) + (layers & HARMONY ? .6 * tri(lp3) : 0)) * leadAmp;", "const lead = (tri(lp1) + .5 * tri(lp2) + (layers & HARMONY ? .6 * tri(lp3) + .25 * tri(2 * lp1 % 1) : 0)) * leadAmp;"]],
+    "arp-in-prelude-2nd-half": [["layers = LAYERS[section] & SOLO;", "layers = (LAYERS[section] | (b > 3 && b < 8 ? 32 : 0)) & SOLO;"]]
+  }
+}

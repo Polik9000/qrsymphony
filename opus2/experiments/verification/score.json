@@ -1,0 +1,364 @@
+{
+ "title": "Allegro in G",
+ "tempo": 132,
+ "bar": 16,
+ "bars": 73,
+ "ticks": 1168,
+ "keys": [
+  [
+   144,
+   "D"
+  ],
+  [
+   184,
+   "A"
+  ],
+  [
+   192,
+   "D"
+  ],
+  [
+   448,
+   "d"
+  ],
+  [
+   496,
+   "a"
+  ],
+  [
+   544,
+   "G"
+  ],
+  [
+   1072,
+   "C"
+  ],
+  [
+   1088,
+   "G"
+  ]
+ ],
+ "voices": [
+  [
+   "fpM",
+   "fortepiano",
+   1,
+   0,
+   3,
+   9,
+   5
+  ],
+  [
+   "fpA",
+   "fortepiano",
+   4,
+   3,
+   3,
+   6,
+   4
+  ],
+  [
+   "fpS",
+   "fortepiano",
+   4,
+   4,
+   3,
+   5,
+   4
+  ],
+  [
+   "vnM",
+   "strings",
+   1,
+   0,
+   3,
+   7,
+   3
+  ],
+  [
+   "vnL",
+   "strings",
+   1,
+   0,
+   2,
+   6,
+   3
+  ],
+  [
+   "flM",
+   "flute",
+   1,
+   0,
+   4,
+   6,
+   8
+  ],
+  [
+   "flU",
+   "flute",
+   1,
+   0,
+   3,
+   7,
+   8
+  ],
+  [
+   "v2I",
+   "strings",
+   5,
+   3,
+   5,
+   5,
+   4
+  ],
+  [
+   "vaJ",
+   "strings",
+   6,
+   3,
+   5,
+   5,
+   6
+  ],
+  [
+   "v2S",
+   "strings",
+   5,
+   0,
+   5,
+   4,
+   4
+  ],
+  [
+   "vaS",
+   "strings",
+   6,
+   0,
+   5,
+   4,
+   6
+  ],
+  [
+   "vcB",
+   "strings",
+   0,
+   0,
+   3,
+   7,
+   7
+  ],
+  [
+   "cbB",
+   "strings",
+   0,
+   0,
+   2,
+   5,
+   7
+  ],
+  [
+   "pzB",
+   "pizzicato",
+   0,
+   0,
+   3,
+   5,
+   7
+  ],
+  [
+   "vcX",
+   "strings",
+   2,
+   0,
+   3,
+   8,
+   6
+  ],
+  [
+   "flX",
+   "flute",
+   2,
+   0,
+   3,
+   6,
+   8
+  ]
+ ],
+ "sections": [
+  [
+   4,
+   "fpM fpA",
+   4,
+   5,
+   0
+  ],
+  [
+   4,
+   "fpM fpA",
+   5,
+   6,
+   1
+  ],
+  [
+   3,
+   "vnM flM v2I vaJ vcB cbB",
+   8,
+   8,
+   0
+  ],
+  [
+   3,
+   "vnM flM v2I vaJ vcB cbB",
+   8,
+   9,
+   1
+  ],
+  [
+   4,
+   "fpM v2S vaS pzB",
+   4,
+   4,
+   0
+  ],
+  [
+   4,
+   "flU vnL fpA pzB",
+   5,
+   6,
+   1
+  ],
+  [
+   3,
+   "fpM vnM flU v2I vaJ vcB cbB",
+   7,
+   8,
+   0
+  ],
+  [
+   3,
+   "fpM vnM flU v2I vaJ vcB cbB",
+   8,
+   9,
+   2
+  ],
+  [
+   4,
+   "vnM v2S vaS vcB",
+   3,
+   6,
+   0
+  ],
+  [
+   4,
+   "vnM vcX v2S vaS cbB fpA",
+   5,
+   6,
+   0
+  ],
+  [
+   1,
+   "vnM flM v2I vaJ vcB cbB",
+   7,
+   7,
+   0
+  ],
+  [
+   4,
+   "vnM flM fpS v2I vaJ vcB cbB",
+   5,
+   9,
+   0
+  ],
+  [
+   1,
+   "vnM v2S vaS vcB",
+   7,
+   4,
+   5
+  ],
+  [
+   4,
+   "fpM fpA v2S vaS flX",
+   4,
+   5,
+   0
+  ],
+  [
+   4,
+   "fpM fpA v2S vaS pzB flX",
+   5,
+   6,
+   1
+  ],
+  [
+   2,
+   "vnM flM v2I vaJ vcB cbB",
+   8,
+   9,
+   1
+  ],
+  [
+   4,
+   "fpM v2S vaS pzB",
+   4,
+   4,
+   0
+  ],
+  [
+   4,
+   "flM vnM fpA pzB",
+   5,
+   6,
+   1
+  ],
+  [
+   3,
+   "fpM vnM flU v2I vaJ vcB cbB",
+   7,
+   8,
+   0
+  ],
+  [
+   3,
+   "fpM vnM flU v2I vaJ vcB cbB",
+   8,
+   9,
+   2
+  ],
+  [
+   4,
+   "fpM v2S vaS vcB",
+   4,
+   3,
+   0
+  ],
+  [
+   2,
+   "fpM vnM flM v2I vaJ vcB cbB",
+   8,
+   9,
+   4
+  ],
+  [
+   1,
+   "fpM vnM flM v2S vaS vcB cbB",
+   9,
+   9,
+   3
+  ]
+ ],
+ "packed_chars": {
+  "parts": [
+   235,
+   385,
+   83
+  ],
+  "voices": 96,
+  "sections": 184
+ },
+ "notes_written": [
+  156,
+  330,
+  27
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "top": [
+  [
+   "Music",
+   0.759
+  ],
+  [
+   "Choir",
+   0.133
+  ],
+  [
+   "Speech",
+   0.058
+  ],
+  [
+   "Chant",
+   0.055
+  ],
+  [
+   "Musical instrument",
+   0.053
+  ],
+  [
+   "Gospel music",
+   0.044
+  ],
+  [
+   "New-age music",
+   0.039
+  ],
+  [
+   "Ambient music",
+   0.037
+  ],
+  [
+   "Piano",
+   0.037
+  ],
+  [
+   "Keyboard (musical)",
+   0.037
+  ],
+  [
+   "Organ",
+   0.029
+  ],
+  [
+   "Singing",
+   0.029
+  ]
+ ],
+ "families": {
+  "singing": {
+   "score": 0.133,
+   "label": "Choir"
+  },
+  "synthetic_singing": {
+   "score": 0.002,
+   "label": "Synthetic singing"
+  },
+  "synth": {
+   "score": 0.025,
+   "label": "Electronic organ"
+  },
+  "classical": {
+   "score": 0.023,
+   "label": "Opera"
+  },
+  "keyboard": {
+   "score": 0.037,
+   "label": "Piano"
+  },
+  "plucked": {
+   "score": 0.002,
+   "label": "Guitar"
+  },
+  "strings": {
+   "score": 0.001,
+   "label": "Violin, fiddle"
+  },
+  "woodwind": {
+   "score": 0.001,
+   "label": "Wind instrument, woodwind instrument"
+  },
+  "organ": {
+   "score": 0.029,
+   "label": "Organ"
+  },
+  "electronic": {
+   "score": 0.039,
+   "label": "New-age music"
+  }
+ },
+ "music": 0.759,
+ "speech": 0.058
+}

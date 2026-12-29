@@ -1,0 +1,54 @@
+[
+ {
+  "design": "first design: 30-82 ms lines",
+  "delay_lines_samples": [
+   1447,
+   1789,
+   2137,
+   2473,
+   2843,
+   3181,
+   3511,
+   3923
+  ],
+  "feedback": 0.85,
+  "damping": 0.4,
+  "RT60_s": 2.09,
+  "RT60_250Hz": 2.53,
+  "RT60_1kHz": 2.07,
+  "RT60_4kHz": 1.06,
+  "RT60_8kHz": 0.59,
+  "echo_density_50ms": 0.03,
+  "echo_density_150ms": 0.45,
+  "echo_density_400ms": 0.56,
+  "response_ripple_dB": 6.1,
+  "LR_correlation": 0.11,
+  "first_echo_ms": 30.1
+ },
+ {
+  "design": "FINAL: 15-60 ms lines, feedback .88",
+  "delay_lines_samples": [
+   733,
+   1019,
+   1361,
+   1657,
+   1973,
+   2281,
+   2609,
+   2887
+  ],
+  "feedback": 0.88,
+  "damping": 0.4,
+  "RT60_s": 1.78,
+  "RT60_250Hz": 2.05,
+  "RT60_1kHz": 1.75,
+  "RT60_4kHz": 0.82,
+  "RT60_8kHz": 0.45,
+  "echo_density_50ms": 0.13,
+  "echo_density_150ms": 0.64,
+  "echo_density_400ms": 0.9,
+  "response_ripple_dB": 6.2,
+  "LR_correlation": 0.15,
+  "first_echo_ms": 15.3
+ }
+]

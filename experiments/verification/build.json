@@ -1,0 +1,112 @@
+{
+ "built": "2026-11-12T07:49:33",
+ "source_bytes": 18040,
+ "minified_bytes": 4569,
+ "deflate_bytes": 2637,
+ "digits": 6351,
+ "bootstrap": "loop",
+ "head_bytes": 217,
+ "url_bytes": 6568,
+ "url_sha256": "44b853b69b4d260e7ae9c0a3b4a704e71026a7634229e36d9eb06ee83b71c8ec",
+ "minifier": {
+  "source_bytes": 18308,
+  "chain_bytes": 4569,
+  "chosen": "chain"
+ },
+ "budget": {
+  "bits_needed_v40": 22944,
+  "url_bytes": 6568,
+  "L": {
+   "capacity_bits": 23648,
+   "fits": true,
+   "used_pct": 97.02,
+   "spare_bits": 704,
+   "min_version": 40
+  },
+  "M": {
+   "capacity_bits": 18672,
+   "fits": false,
+   "used_pct": 122.88,
+   "spare_bits": -4272,
+   "min_version": null
+  },
+  "Q": {
+   "capacity_bits": 13328,
+   "fits": false,
+   "used_pct": 172.15,
+   "spare_bits": -9616,
+   "min_version": null
+  },
+  "H": {
+   "capacity_bits": 10208,
+   "fits": false,
+   "used_pct": 224.76,
+   "spare_bits": -12736,
+   "min_version": null
+  }
+ },
+ "qr": {
+  "version": 40,
+  "modules": 177,
+  "ecc": "L",
+  "mask": 7,
+  "format_info_from_matrix": {
+   "ecc": "L",
+   "mask": 7,
+   "bch_ok": true,
+   "version": 40,
+   "modules": 177
+  },
+  "segments": [
+   {
+    "mode": "byte",
+    "characters": 217,
+    "data_bits": 1736,
+    "header_bits": 20
+   },
+   {
+    "mode": "numeric",
+    "characters": 6351,
+    "data_bits": 21170,
+    "header_bits": 18
+   }
+  ],
+  "bits_used": 22944,
+  "capacity_bits": 23648,
+  "capacity_codewords": 2956,
+  "used_pct": 97.02,
+  "spare_bits": 704,
+  "url_bytes": 6568,
+  "png": {
+   "pixels": 1480,
+   "scale_px_per_module": 8,
+   "quiet_zone_modules": 4
+  },
+  "structured_append": false,
+  "eci": false
+ },
+ "render": {
+  "rate": 48000,
+  "contextRate": 48000,
+  "frames": 6819840,
+  "duration": 142.08,
+  "chunks": 74,
+  "maxGapFrames": 0,
+  "overlaps": 0,
+  "peak": 0.90525,
+  "replay": {
+   "scheduledAgain": 74,
+   "contexts": 2,
+   "states": [
+    "closed",
+    "running"
+   ]
+  },
+  "ui": {
+   "before": "<button style=\"position:fixed;inset:0;width:100%;background:#112;color:#fff;font:9vw sans-serif\">\u25b6 PLAY",
+   "playing": "<button style=\"position:fixed;inset:0;width:100%;background:#112;color:#fff;font:9vw sans-serif\">\u25a0 STOP",
+   "ended": "<button style=\"position:fixed;inset:0;width:100%;background:#112;color:#fff;font:9vw sans-serif\">\u25b6 PLAY"
+  },
+  "title": "QR Symphony"
+ }
+}

@@ -1,0 +1,1 @@
+{"name":"qrsymphony","version":"1.0.0","private":true,"type":"module","description":"A composed piece of music inside one QR code","devDependencies":{"esbuild":"^0.28.2","jsqr":"^1.4.0","lz-string":"^1.5.0","pngjs":"^7.0.0","regpack":"^5.0.1","roadroller":"^2.1.0","terser":"^5.51.2","zxing-wasm":"^3.1.6"}}

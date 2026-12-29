@@ -1,0 +1,15 @@
+{
+  "base": "src/song.js",
+  "variants": {
+    "no-lead(+harm)": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~(64 + 256);"]],
+    "no-arp": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~32;"]],
+    "no-pad": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~16;"]],
+    "no-bell": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~128;"]],
+    "no-drums": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~(1 + 2 + 4 + 512 + 1024);"]],
+    "no-bass": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~8;"]],
+    "no-harmony": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~256;"]],
+    "no-clap": [["const SOLO = globalThis.QRS_LAYERS ?? -1;", "const SOLO = ~2;"]],
+    "no-reverb": [["+ echoOutL + wetL * .2)", "+ echoOutL)"], ["+ echoOutR + wetR * .2)", "+ echoOutR)"]],
+    "no-fx": [["+ echoOutL + wetL * .2)", ")"], ["+ echoOutR + wetR * .2)", ")"]]
+  }
+}

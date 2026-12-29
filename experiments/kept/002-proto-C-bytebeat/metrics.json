@@ -1,0 +1,359 @@
+{
+ "file": "preview.wav",
+ "sample_rate": 48000,
+ "channels": 2,
+ "frames": 2016000,
+ "duration_s": 42.0,
+ "peak_dbfs": [
+  -1.94,
+  -1.94
+ ],
+ "true_peak_dbtp": 0.06,
+ "full_scale_samples": 0,
+ "rms_dbfs": -7.46,
+ "crest_factor_db": 5.52,
+ "lufs_integrated": -9.36,
+ "lufs_short_term_max": -8.85,
+ "loudness_range_approx_lu": 0.87,
+ "dc_offset": [
+  -0.294737,
+  -0.294737
+ ],
+ "leading_silence_ms": 0,
+ "trailing_silence_ms": 0,
+ "last_50ms_peak_dbfs": -34.3,
+ "first_sample_abs": 0.79999,
+ "longest_internal_gap_ms": 10,
+ "longest_internal_gap_at_s": 41.97,
+ "stereo_correlation": 1.0,
+ "side_to_mid_db": -240.0,
+ "mono_folddown_lu": -0.0,
+ "bass_below_120hz_correlation": 1.0,
+ "max_sample_jump": 1.5437,
+ "jumps_over_0p25": 28832,
+ "jumps_over_0p5": 12242,
+ "band_energy_pct": {
+  "sub_20_60": 2.79,
+  "bass_60_250": 52.5,
+  "lowmid_250_500": 6.66,
+  "mid_500_2k": 27.5,
+  "highmid_2k_6k": 8.06,
+  "high_6k_12k": 1.56,
+  "air_12k_20k": 0.94
+ },
+ "spectral_centroid_hz": 237.0,
+ "spectral_tilt_db_per_octave": -0.75,
+ "small_speaker_loss_lu": -2.03,
+ "energy_above_16k_pct": 0.729,
+ "chroma_pct": {
+  "C": 7.8,
+  "C#": 6.6,
+  "D": 6.9,
+  "D#": 6.9,
+  "E": 7.6,
+  "F": 7.9,
+  "F#": 8.3,
+  "G": 8.6,
+  "G#": 8.5,
+  "A": 10.8,
+  "A#": 8.8,
+  "B": 11.3
+ },
+ "key_estimates": [
+  {
+   "key": "B minor",
+   "r": 0.379
+  },
+  {
+   "key": "A minor",
+   "r": 0.376
+  },
+  {
+   "key": "E major",
+   "r": 0.352
+  }
+ ],
+ "tempo_estimate_bpm": 117.2,
+ "beat_periodicity": 0.927,
+ "bars": [
+  {
+   "bar": 0,
+   "rms_db": -6.3,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "G#",
+    "G"
+   ],
+   "dissonance": 0.0321
+  },
+  {
+   "bar": 1,
+   "rms_db": -6.3,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "A#",
+    "G"
+   ],
+   "dissonance": 0.0295
+  },
+  {
+   "bar": 2,
+   "rms_db": -6.3,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "G#",
+    "A#"
+   ],
+   "dissonance": 0.033
+  },
+  {
+   "bar": 3,
+   "rms_db": -6.3,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0324
+  },
+  {
+   "bar": 4,
+   "rms_db": -7.3,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "G#",
+    "F#"
+   ],
+   "dissonance": 0.0411
+  },
+  {
+   "bar": 5,
+   "rms_db": -7.3,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "C"
+   ],
+   "dissonance": 0.0412
+  },
+  {
+   "bar": 6,
+   "rms_db": -7.4,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "A#"
+   ],
+   "dissonance": 0.0461
+  },
+  {
+   "bar": 7,
+   "rms_db": -7.4,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "A#"
+   ],
+   "dissonance": 0.0497
+  },
+  {
+   "bar": 8,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0404
+  },
+  {
+   "bar": 9,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "A#",
+    "F#"
+   ],
+   "dissonance": 0.0409
+  },
+  {
+   "bar": 10,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "A#",
+    "G"
+   ],
+   "dissonance": 0.0419
+  },
+  {
+   "bar": 11,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.043
+  },
+  {
+   "bar": 12,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "G#",
+    "A#"
+   ],
+   "dissonance": 0.0407
+  },
+  {
+   "bar": 13,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "C"
+   ],
+   "dissonance": 0.0408
+  },
+  {
+   "bar": 14,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "A#"
+   ],
+   "dissonance": 0.0437
+  },
+  {
+   "bar": 15,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "A#"
+   ],
+   "dissonance": 0.0473
+  },
+  {
+   "bar": 16,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0404
+  },
+  {
+   "bar": 17,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "A#",
+    "F#"
+   ],
+   "dissonance": 0.0409
+  },
+  {
+   "bar": 18,
+   "rms_db": -7.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "A",
+    "B",
+    "A#",
+    "G"
+   ],
+   "dissonance": 0.0419
+  },
+  {
+   "bar": 19,
+   "rms_db": -8.7,
+   "peak_db": -1.9,
+   "top_pcs": [
+    "B",
+    "A",
+    "G",
+    "A#"
+   ],
+   "dissonance": 0.0431
+  },
+  {
+   "bar": 20,
+   "rms_db": -18.8,
+   "peak_db": -7.6,
+   "top_pcs": [
+    "B",
+    "A",
+    "F#",
+    "G#"
+   ],
+   "dissonance": 0.04
+  }
+ ],
+ "bar_rms_db_min_max": [
+  -18.8,
+  -6.3
+ ],
+ "most_dissonant_bars": [
+  [
+   7,
+   0.0497
+  ],
+  [
+   15,
+   0.0473
+  ],
+  [
+   6,
+   0.0461
+  ],
+  [
+   14,
+   0.0437
+  ],
+  [
+   19,
+   0.0431
+  ]
+ ],
+ "mean_dissonance": 0.0405
+}

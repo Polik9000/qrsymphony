@@ -1,0 +1,416 @@
+{
+ "piano": {
+  "what": "solo piano, Mozart sonata K.545, Allegro",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMozart_-_Piano_Sonata_No._16_in_C_major_-_I._Allegro.ogg",
+  "licence": "CC BY-SA 3.0 de",
+  "excerpt_s": [
+   0,
+   40
+  ],
+  "aesthetics": {
+   "PQ": 7.521,
+   "PC": 3.304,
+   "CE": 7.498,
+   "CU": 7.891
+  },
+  "top": [
+   [
+    "Music",
+    0.78
+   ],
+   [
+    "Piano",
+    0.548
+   ],
+   [
+    "Keyboard (musical)",
+    0.453
+   ],
+   [
+    "Electric piano",
+    0.292
+   ],
+   [
+    "Musical instrument",
+    0.28
+   ],
+   [
+    "Classical music",
+    0.056
+   ],
+   [
+    "Harpsichord",
+    0.051
+   ],
+   [
+    "Tender music",
+    0.026
+   ],
+   [
+    "Lullaby",
+    0.02
+   ],
+   [
+    "New-age music",
+    0.02
+   ]
+  ],
+  "families": {
+   "singing": 0.001,
+   "synthetic_singing": 0.0,
+   "synth": 0.009,
+   "classical": 0.056,
+   "keyboard": 0.548,
+   "plucked": 0.006,
+   "strings": 0.003,
+   "woodwind": 0.001,
+   "organ": 0.004,
+   "electronic": 0.02
+  }
+ },
+ "strings": {
+  "what": "string orchestra, Mozart K.525, Allegro",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg",
+  "licence": "CC BY-SA 2.0",
+  "excerpt_s": [
+   0,
+   40
+  ],
+  "aesthetics": {
+   "PQ": 8.246,
+   "PC": 6.202,
+   "CE": 8.101,
+   "CU": 8.314
+  },
+  "top": [
+   [
+    "Music",
+    0.67
+   ],
+   [
+    "Violin, fiddle",
+    0.525
+   ],
+   [
+    "Cello",
+    0.368
+   ],
+   [
+    "Musical instrument",
+    0.354
+   ],
+   [
+    "Bowed string instrument",
+    0.328
+   ],
+   [
+    "Orchestra",
+    0.289
+   ],
+   [
+    "String section",
+    0.173
+   ],
+   [
+    "Classical music",
+    0.136
+   ],
+   [
+    "Double bass",
+    0.095
+   ],
+   [
+    "Opera",
+    0.016
+   ]
+  ],
+  "families": {
+   "singing": 0.016,
+   "synthetic_singing": 0.0,
+   "synth": 0.0,
+   "classical": 0.289,
+   "keyboard": 0.014,
+   "plucked": 0.005,
+   "strings": 0.525,
+   "woodwind": 0.002,
+   "organ": 0.001,
+   "electronic": 0.001
+  }
+ },
+ "quartet": {
+  "what": "string quartet, Mozart K.421",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMozart_-_String_Quartet_No._15_in_D_minor%2C_K421_-_I._Allegro_moderato_%28Musopen_String_Quartet%29.flac",
+  "licence": "Public domain",
+  "excerpt_s": [
+   0,
+   40
+  ],
+  "aesthetics": {
+   "PQ": 7.932,
+   "PC": 5.419,
+   "CE": 7.929,
+   "CU": 8.022
+  },
+  "top": [
+   [
+    "Violin, fiddle",
+    0.7
+   ],
+   [
+    "Music",
+    0.638
+   ],
+   [
+    "Cello",
+    0.566
+   ],
+   [
+    "Bowed string instrument",
+    0.494
+   ],
+   [
+    "Musical instrument",
+    0.398
+   ],
+   [
+    "String section",
+    0.198
+   ],
+   [
+    "Double bass",
+    0.164
+   ],
+   [
+    "Orchestra",
+    0.152
+   ],
+   [
+    "Classical music",
+    0.119
+   ],
+   [
+    "Piano",
+    0.016
+   ]
+  ],
+  "families": {
+   "singing": 0.004,
+   "synthetic_singing": 0.0,
+   "synth": 0.0,
+   "classical": 0.152,
+   "keyboard": 0.016,
+   "plucked": 0.006,
+   "strings": 0.7,
+   "woodwind": 0.003,
+   "organ": 0.001,
+   "electronic": 0.0
+  }
+ },
+ "flute": {
+  "what": "flute and orchestra, Mozart K.313",
+  "source": "https://commons.wikimedia.org/wiki/File%3AWolfgang_Amadeus_Mozart_-_flute_concerto_in_g_major%2C_k._313_-_i._allegro_maestoso.ogg",
+  "licence": "Public domain",
+  "excerpt_s": [
+   60,
+   100
+  ],
+  "aesthetics": {
+   "PQ": 7.529,
+   "PC": 5.559,
+   "CE": 7.53,
+   "CU": 7.882
+  },
+  "top": [
+   [
+    "Music",
+    0.769
+   ],
+   [
+    "Flute",
+    0.712
+   ],
+   [
+    "Musical instrument",
+    0.335
+   ],
+   [
+    "Violin, fiddle",
+    0.324
+   ],
+   [
+    "Orchestra",
+    0.197
+   ],
+   [
+    "Classical music",
+    0.148
+   ],
+   [
+    "Wind instrument, woodwind instrument",
+    0.141
+   ],
+   [
+    "Bowed string instrument",
+    0.099
+   ],
+   [
+    "Cello",
+    0.08
+   ],
+   [
+    "Clarinet",
+    0.037
+   ]
+  ],
+  "families": {
+   "singing": 0.008,
+   "synthetic_singing": 0.0,
+   "synth": 0.001,
+   "classical": 0.197,
+   "keyboard": 0.015,
+   "plucked": 0.002,
+   "strings": 0.324,
+   "woodwind": 0.712,
+   "organ": 0.001,
+   "electronic": 0.002
+  }
+ },
+ "soprano": {
+  "what": "soprano solo with orchestra, Mozart K.339 Laudate Dominum",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMozart_-_Vesperae_Solemmes_de_Confessore_-_Laudate_Dominum.ogg",
+  "licence": "CC BY-SA 2.0",
+  "excerpt_s": [
+   40,
+   80
+  ],
+  "aesthetics": {
+   "PQ": 7.832,
+   "PC": 6.282,
+   "CE": 7.442,
+   "CU": 7.532
+  },
+  "top": [
+   [
+    "Opera",
+    0.877
+   ],
+   [
+    "Music",
+    0.781
+   ],
+   [
+    "Orchestra",
+    0.323
+   ],
+   [
+    "Classical music",
+    0.273
+   ],
+   [
+    "Violin, fiddle",
+    0.213
+   ],
+   [
+    "Musical instrument",
+    0.204
+   ],
+   [
+    "Singing",
+    0.138
+   ],
+   [
+    "Bowed string instrument",
+    0.137
+   ],
+   [
+    "Cello",
+    0.125
+   ],
+   [
+    "Choir",
+    0.024
+   ]
+  ],
+  "families": {
+   "singing": 0.877,
+   "synthetic_singing": 0.0,
+   "synth": 0.001,
+   "classical": 0.877,
+   "keyboard": 0.013,
+   "plucked": 0.003,
+   "strings": 0.213,
+   "woodwind": 0.001,
+   "organ": 0.001,
+   "electronic": 0.001
+  }
+ },
+ "choir": {
+  "what": "mixed choir with accompaniment, Mozart Ave verum corpus",
+  "source": "https://commons.wikimedia.org/wiki/File%3AAve_verum_Mozart_Senftenberg2008.ogg",
+  "licence": "CC BY-SA 3.0",
+  "excerpt_s": [
+   10,
+   50
+  ],
+  "aesthetics": {
+   "PQ": 6.856,
+   "PC": 5.769,
+   "CE": 5.57,
+   "CU": 6.9
+  },
+  "top": [
+   [
+    "Music",
+    0.814
+   ],
+   [
+    "Choir",
+    0.285
+   ],
+   [
+    "Opera",
+    0.206
+   ],
+   [
+    "Orchestra",
+    0.186
+   ],
+   [
+    "Classical music",
+    0.116
+   ],
+   [
+    "Musical instrument",
+    0.083
+   ],
+   [
+    "Singing",
+    0.067
+   ],
+   [
+    "New-age music",
+    0.057
+   ],
+   [
+    "Gospel music",
+    0.028
+   ],
+   [
+    "Chant",
+    0.025
+   ]
+  ],
+  "families": {
+   "singing": 0.285,
+   "synthetic_singing": 0.0,
+   "synth": 0.002,
+   "classical": 0.206,
+   "keyboard": 0.017,
+   "plucked": 0.002,
+   "strings": 0.021,
+   "woodwind": 0.0,
+   "organ": 0.005,
+   "electronic": 0.057
+  }
+ }
+}

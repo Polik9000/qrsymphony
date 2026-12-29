@@ -1,0 +1,136 @@
+{
+ "score": "src/scores/proto_vocal.py",
+ "segment": [
+  7.3,
+  46
+ ],
+ "show": [
+  "singing",
+  "synth",
+  "organ",
+  "keyboard",
+  "classical",
+  "strings",
+  "electronic"
+ ],
+ "variants": {
+  "jubilate+alleluia": [
+   [
+    "score:LYRICS = \"a le lu ja a le lu ja a le lu ja a le lu ja a me\"",
+    "LYRICS = \"ju bi la te ju bi la te a le lu ja a le lu ja a me\""
+   ]
+  ],
+  "sibilant-test": [
+   [
+    "score:LYRICS = \"a le lu ja a le lu ja a le lu ja a le lu ja a me\"",
+    "LYRICS = \"sa le lu ja sa le lu ja sa le lu ja sa le lu ja a me\""
+   ]
+  ],
+  "kyrie-like": [
+   [
+    "score:LYRICS = \"a le lu ja a le lu ja a le lu ja a le lu ja a me\"",
+    "LYRICS = \"ki ri e le ki ri e le i so ne le ki ri e le a me\""
+   ]
+  ],
+  "a-cappella": [
+   [
+    "score:(\"stS\", \"strings\", 1, 0, 3, 5, 3),",
+    "(\"stS\", \"strings\", 1, 0, 3, 0, 3),"
+   ],
+   [
+    "score:(\"stA\", \"strings\", 2, 0, 3, 4, 4),",
+    "(\"stA\", \"strings\", 2, 0, 3, 0, 4),"
+   ],
+   [
+    "score:(\"stT\", \"strings\", 3, 0, 3, 4, 6),",
+    "(\"stT\", \"strings\", 3, 0, 3, 0, 6),"
+   ],
+   [
+    "score:(\"stB\", \"strings\", 0, 0, 3, 5, 7),",
+    "(\"stB\", \"strings\", 0, 0, 3, 0, 7),"
+   ],
+   [
+    "score:(\"cbB\", \"strings\", 0, 0, 2, 4, 7),",
+    "(\"cbB\", \"strings\", 0, 0, 2, 0, 7),"
+   ]
+  ],
+  "a-cappella+jubilate": [
+   [
+    "score:(\"stS\", \"strings\", 1, 0, 3, 5, 3),",
+    "(\"stS\", \"strings\", 1, 0, 3, 0, 3),"
+   ],
+   [
+    "score:(\"stA\", \"strings\", 2, 0, 3, 4, 4),",
+    "(\"stA\", \"strings\", 2, 0, 3, 0, 4),"
+   ],
+   [
+    "score:(\"stT\", \"strings\", 3, 0, 3, 4, 6),",
+    "(\"stT\", \"strings\", 3, 0, 3, 0, 6),"
+   ],
+   [
+    "score:(\"stB\", \"strings\", 0, 0, 3, 5, 7),",
+    "(\"stB\", \"strings\", 0, 0, 3, 0, 7),"
+   ],
+   [
+    "score:(\"cbB\", \"strings\", 0, 0, 2, 4, 7),",
+    "(\"cbB\", \"strings\", 0, 0, 2, 0, 7),"
+   ],
+   [
+    "score:LYRICS = \"a le lu ja a le lu ja a le lu ja a le lu ja a me\"",
+    "LYRICS = \"ju bi la te ju bi la te a le lu ja a le lu ja a me\""
+   ]
+  ],
+  "a-cappella+sibilant": [
+   [
+    "score:(\"stS\", \"strings\", 1, 0, 3, 5, 3),",
+    "(\"stS\", \"strings\", 1, 0, 3, 0, 3),"
+   ],
+   [
+    "score:(\"stA\", \"strings\", 2, 0, 3, 4, 4),",
+    "(\"stA\", \"strings\", 2, 0, 3, 0, 4),"
+   ],
+   [
+    "score:(\"stT\", \"strings\", 3, 0, 3, 4, 6),",
+    "(\"stT\", \"strings\", 3, 0, 3, 0, 6),"
+   ],
+   [
+    "score:(\"stB\", \"strings\", 0, 0, 3, 5, 7),",
+    "(\"stB\", \"strings\", 0, 0, 3, 0, 7),"
+   ],
+   [
+    "score:(\"cbB\", \"strings\", 0, 0, 2, 4, 7),",
+    "(\"cbB\", \"strings\", 0, 0, 2, 0, 7),"
+   ],
+   [
+    "score:LYRICS = \"a le lu ja a le lu ja a le lu ja a le lu ja a me\"",
+    "LYRICS = \"sa le lu ja sa le lu ja sa le lu ja sa le lu ja a me\""
+   ]
+  ],
+  "soft-strings+jubilate": [
+   [
+    "score:(\"stS\", \"strings\", 1, 0, 3, 5, 3),",
+    "(\"stS\", \"strings\", 1, 0, 3, 2, 3),"
+   ],
+   [
+    "score:(\"stA\", \"strings\", 2, 0, 3, 4, 4),",
+    "(\"stA\", \"strings\", 2, 0, 3, 2, 4),"
+   ],
+   [
+    "score:(\"stT\", \"strings\", 3, 0, 3, 4, 6),",
+    "(\"stT\", \"strings\", 3, 0, 3, 2, 6),"
+   ],
+   [
+    "score:(\"stB\", \"strings\", 0, 0, 3, 5, 7),",
+    "(\"stB\", \"strings\", 0, 0, 3, 2, 7),"
+   ],
+   [
+    "score:(\"cbB\", \"strings\", 0, 0, 2, 4, 7),",
+    "(\"cbB\", \"strings\", 0, 0, 2, 2, 7),"
+   ],
+   [
+    "score:LYRICS = \"a le lu ja a le lu ja a le lu ja a le lu ja a me\"",
+    "LYRICS = \"ju bi la te ju bi la te a le lu ja a le lu ja a me\""
+   ]
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+QR SYMPHONY — STATISTICS
+(every value below is read from a measurement file in experiments/verification/; nothing is typed by hand)
+generated 2026-11-12T08:03:13
+
+URL
+  final URL length                    6568 bytes (UTF-8; pure ASCII, 6568 characters)
+  SHA-256 of the URL                  44b853b69b4d260e7ae9c0a3b4a704e71026a7634229e36d9eb06ee83b71c8ec
+  layout                              data:text/html, + 202-byte inflate bootstrap + 6351 decimal digits
+
+QR CODE
+  symbols                             1 (standard QR Code, Model 2; no Structured Append, no ECI)
+  version                             40  (177 x 177 modules)
+  error correction level              L  (mask pattern 7)
+  segment 1                           byte mode, 217 characters, 20 header + 1736 data bits
+  segment 2                           numeric mode, 6351 characters, 18 header + 21170 data bits
+  total encoded capacity              23648 data bits = 2956 data codewords (2953 bytes if it were pure byte mode)
+  bits used                           22944  (97.02 % of capacity, 704 bits spare)
+  final.png                           1480 x 1480 px, 8 px per module, 4-module quiet zone
+  final.svg                           vector, same modules as the PNG: True
+
+CODE AND COMPRESSION
+  readable source (src/song.js)       18040 bytes
+  minified JavaScript                 4569 bytes   (esbuild, then terser)
+  compressed payload                  2637 bytes   (57.7 % of the minified code)
+  payload as text                     6351 decimal digits (the deflate stream read as one big-endian integer)
+  compression algorithm               raw DEFLATE (RFC 1951), produced by zopfli (1000 iterations)
+  decompression                       the browser's built-in DecompressionStream('deflate-raw'); BigInt() parses the digits;
+                                      bootstrap = 202 bytes of HTML/JS in the URL, no decompressor is shipped
+
+MUSIC
+  composition duration                142.08 s  (2 min 22.1 s; 72 bars at 125 BPM + ritardando + reverb tail)
+  sample rate                         48000 Hz, stereo, 32-bit float rendering (final.wav: 16-bit PCM)
+  musical layers                      10: kick, clap/snare, hi-hats, crash/riser/glitch, bass, pad, arpeggio, lead, second voice, bell
+                                      (24 oscillators + 1 noise source; side-chain, ping-pong echo, 8-line reverb, soft-clip master)
+  form                                9 sections x 8 bars: Prelude, Groove, Theme, Theme', Lift, Breakdown, Finale, Finale', Coda
+  key / tempo                         D minor -> E minor (pivot modulation), final chord E major; 125 BPM with closing ritardando
+
+SIGNAL MEASUREMENTS of final.wav (objective analysis, not listening)
+  peak / true peak                    -0.86 dBFS / -0.84 dBTP;  samples at full scale: 0
+  integrated loudness                 -10.59 LUFS (ITU-R BS.1770);  RMS -12.63 dBFS;  crest factor 11.77 dB
+  DC offset                           [0.00067, 0.000683]
+  leading / trailing silence          0 ms / 1000 ms;  last 50 ms peak -90.3 dBFS
+  stereo                              L/R correlation 0.784, mono fold-down -0.64 LU, below 120 Hz correlation 0.997
+  spectral balance                    {'sub_20_60': 27.12, 'bass_60_250': 34.09, 'lowmid_250_500': 9.34, 'mid_500_2k': 24.42, 'highmid_2k_6k': 2.87, 'high_6k_12k': 1.66, 'air_12k_20k': 0.51}
+  spectral tilt                       -1.99 dB/octave (third-octave levels);  loss when high-passed at 200 Hz: -1.8 LU
+  tempo estimate                      62.5 BPM (= 125 / 2), beat periodicity 0.941
+  key per section (expected)          D minor (D minor), D minor (D minor), D minor (D minor), D minor (D minor), F major (D minor), D minor (D minor), G major (E minor), E minor (E minor), E major (E minor), E major (-)
+  pitch check, lead                   162 of 162 notes within 15 cents of the score (max 6.7 cents, silent notes 0)
+  pitch check, bell                   66 of 66 notes within 15 cents of the score (max 2.55 cents, silent notes 0)
+  aesthetics proxy model              PQ 8.314, CE 7.179, PC 5.387, CU 8.091 (Audiobox Aesthetics, 1-10; a model score, NOT a listening test)
+
+VERIFICATION RESULTS
+  URL -> JS -> URL round trip          identical: True (asserted during the build)
+  QR decode, zxing-cpp              decoded: True, byte-identical to final-url.txt: True, reports EC level L
+  QR decode, opencv                 decoded: True, byte-identical to final-url.txt: True
+  QR decode, jsqr                   decoded: True, byte-identical to final-url.txt: True, segments [{'type': 'byte', 'length': 217}, {'type': 'numeric', 'length': 6351}]
+  QR decode, zxing-wasm             decoded: True, byte-identical to final-url.txt: True
+  read from the PNG pixels            version 40, EC level L, mask 7, format BCH ok: True, quiet zone 4.0 modules
+  QR decode of rasterised SVG         decoded: True, byte-identical: True
+  second, independent QR encoder      segno 1.6.6, same segments / level / mask 7: module matrix identical to final.png: True (0 differing modules)
+  final.html vs URL payload audio     same length: True, max sample difference 0.0, bit-identical: True
+  Node render of the URL payload      74 chunks, schedule gaps 0 frames, overlaps 0, replay re-schedules 74 chunks
+  QR scan simulation (zxing-cpp)      passes/3 after degradation:
+      module size (px)                                     6.0:3/3  4.0:3/3  3.0:3/3  2.5:3/3  2.0:3/3  1.7:3/3  1.5:3/3
+      gaussian blur sigma at 4 px/module                   0.6:3/3  1.0:3/3  1.4:3/3  1.8:3/3  2.2:0/3
+      sensor noise sigma (of 255) at 4 px/module           10:3/3  25:3/3  40:3/3  60:0/3  80:0/3
+      JPEG quality at 4 px/module                          70:3/3  40:3/3  20:3/3  10:3/3  5:3/3
+      rotation (degrees) at 4 px/module                    2:3/3  7:3/3  15:3/3  30:3/3  45:3/3
+      perspective tilt (fraction of width) at 4 px/module  0.03:3/3  0.06:3/3  0.10:3/3  0.15:3/3
+      low contrast (black..white levels) at 4 px/module    40-215:3/3  80-175:3/3  100-155:3/3  115-140:3/3
+      randomly flipped modules (%)                         0.2:3/3  0.4:3/3  0.6:3/3  0.8:2/3  1.2:0/3  2.0:0/3
+      phone-photo mix (px/module, blur, noise, JPEG, tilt) 4.0/0.7/8/70/0.03:3/3  3.0/0.7/8/60/0.03:3/3  3.0/1.0/12/50/0.05:3/3  2.5/1.0/12/50/0.05:0/3
+  Firefox (Playwright build)
+      browser                           firefox 155.0
+      before click                      label '▶ PLAY', title 'QR Symphony', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.069 s per second
+      analyser tap on destination       RMS 0.04115 .. 0.09776  non-silent: True
+      schedule                          74 buffers, 142.08 s, max scheduling error 1.2e-14 s
+      render-ahead speed                25.0 x real time
+      samples vs Node reference render  max difference 5.96e-08 (1 unit in the last place of a float32), correlation 1.000000000000
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      full-length real-time playback    returned to PLAY by itself: True after 142.1 s (music 142.1 s)
+      page errors / network requests    0 / 0 (offline mode: True)
+  Mozilla Firefox, stock release
+      browser                           Mozilla Firefox 160.0 (build 20261104181552), geckodriver 0.37.1
+      opened via                        address bar: clipboard paste + Enter (address-bar text identical to URL: True, Work Offline: True)
+      location.href == final URL        True   navigator.onLine: False
+      autoplay policy active            context created without a gesture stays 'suspended'
+      before click                      label '▶ PLAY', title 'QR Symphony', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.029 s per second
+      analyser tap on destination       RMS 0.04328 .. 0.10638  non-silent: True
+      schedule                          74 buffers, 142.08 s, max scheduling error 1.6e-14 s
+      render-ahead speed                25.6 x real time
+      samples vs Node reference render  max difference 5.96e-08 (1 unit in the last place of a float32), correlation 1.000000000000
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      full-length real-time playback    returned to PLAY by itself: True after 142.8 s (music 142.1 s)
+      network resources loaded          0 (performance resource entries, Work Offline mode)
+  Chromium (Playwright)
+      browser                           chromium 153.0.8010.12
+      before click                      label '▶ PLAY', title 'QR Symphony', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.011 s per second
+      analyser tap on destination       RMS 0.04364 .. 0.09053  non-silent: True
+      schedule                          74 buffers, 142.08 s, max scheduling error 1.2e-14 s
+      render-ahead speed                16.0 x real time
+      samples vs Node reference render  max difference 5.96e-08 (1 unit in the last place of a float32), correlation 1.000000000000
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      page errors / network requests    0 / 0 (offline mode: True)
+  Google Chrome stable
+      browser                           chromium 157.0.8103.51
+      before click                      label '▶ PLAY', title 'QR Symphony', AudioContexts: 0
+      after click                       label '■ STOP', state running, 48000 Hz, clock +1.029 s per second
+      analyser tap on destination       RMS 0.04795 .. 0.1115  non-silent: True
+      schedule                          74 buffers, 142.08 s, max scheduling error 1.2e-14 s
+      render-ahead speed                15.9 x real time
+      samples vs Node reference render  max difference 5.96e-08 (1 unit in the last place of a float32), correlation 1.000000000000
+      stop / replay                     after stop: '▶ PLAY' ['closed']; replay first buffer identical: True
+      page errors / network requests    0 / 0 (offline mode: True)
+
+NOT TESTED (no hardware / software for it in this environment)
+  * listening: nobody and nothing heard the music during development; all audio claims are signal measurements
+  * scanning the printed or displayed code with a physical phone camera (only software decoders + simulations)
+  * Firefox for Android (same Gecko engine as the tested desktop builds, but not run here); Safari

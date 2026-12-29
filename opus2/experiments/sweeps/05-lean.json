@@ -1,0 +1,48 @@
+{
+ "score": "src/scores/proto_classical.py",
+ "show": [
+  "strings",
+  "classical",
+  "woodwind",
+  "keyboard",
+  "organ",
+  "synth",
+  "electronic"
+ ],
+ "variants": {
+  "no-body": [
+   [
+    "[4, .004, .004, 1500, 1800, .02, .1, .18, 1000, 3, 1],",
+    "[4, .004, .004, 1500, 1800, .02, .2, .18, 1000, 3, 0],"
+   ]
+  ],
+  "no-flutter": [
+   [
+    "flutter += (noise() - flutter) * .003;",
+    "flutter += 0;"
+   ]
+  ],
+  "one-string-per-key": [
+   [
+    "for (let string = 2; string--;) {",
+    "for (let string = 1; string--;) {"
+   ],
+   [
+    "[1, 1, .5],  ",
+    "[1, 1, .8],  "
+   ]
+  ],
+  "no-accent-no-breath": [
+   [
+    "breath *= .999; bow *= .9997;",
+    "breath = 0; bow = 1;"
+   ]
+  ],
+  "three-players": [
+   [
+    "[4, .004, .004, 1500, 1800, .02, .1, .18, 1000, 3, 1],",
+    "[3, .004, .004, 1500, 1800, .02, .13, .18, 1000, 3, 1],"
+   ]
+  ]
+ }
+}

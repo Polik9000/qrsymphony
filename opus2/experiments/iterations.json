@@ -1,0 +1,51 @@
+[
+ {
+  "n": "D1",
+  "log": "allegro-d1",
+  "what": "first complete draft: 72-bar sonata movement on the lean instrumental engine",
+  "verdict": "baseline",
+  "detail": "Composed from scratch in the readable score format, proof-read with lint_score.py (2 parallel octaves found and removed), round trip and tuning verified, then logged as the reference for all rounds."
+ },
+ {
+  "n": "1",
+  "log": "allegro-it1",
+  "what": "close the drops to silence at section ends; set levels from the stems",
+  "verdict": "kept: measured defect removed (models unchanged)",
+  "detail": "In the draft the accompaniment stopped with each section, so the level fell to about -60 dB at four section boundaries, and the solo fortepiano measured 10 dB below the tutti. The bass now plays through to the next section (whole notes instead of half note + rest), the fortepiano is louder and rings longer, the pizzicato and first violins slightly softer: the four gaps are gone (only the two written rests remain) and the solo/tutti difference is about 5 dB. PQ +0.01, CE 0.00: within noise."
+ },
+ {
+  "n": "2",
+  "log": "allegro-it2",
+  "what": "fortepiano string model: softer hammer, slower damper, more string noise",
+  "verdict": "kept: PQ +0.10, CE +0.20 on the whole piece",
+  "detail": "Sweeps 06 and 07 (13 variants on the solo opening). Single changes: softer hammer PQ +0.08, slower damper CE +0.16, no string noise CE -0.15, brighter hammer CE -0.18. Combined (softer hammer, slower damper, stronger noise in the initial string shape): PQ +0.15, CE +0.50 on the opening, PQ +0.10, CE +0.20 on the whole piece."
+ },
+ {
+  "n": "3",
+  "log": "allegro-it3",
+  "what": "string section and flute: slower bow attack and release (and the fortepiano 2 dB softer)",
+  "verdict": "kept (harmless) but no gain on the whole piece: not meaningful",
+  "detail": "Sweep 08 (9 variants on the development). Only the slower bow raised PQ (+0.11 on that section); fewer players, more vibrato, wider scatter and a darker or brighter filter were all neutral or worse. The fortepiano, whose peaks had grown with iteration 2, was set 2 dB softer at the same time. On the whole piece: PQ 0.00, CE +0.01."
+ },
+ {
+  "n": "4",
+  "log": "allegro-it4",
+  "what": "performance rules: more timing scatter between the players",
+  "verdict": "kept: CE +0.05, exactly at the noise threshold",
+  "detail": "Sweep 09 (8 variants on the whole piece): more or no timing scatter, stronger or no metric accents, longer staccato, more legato, tempo 126 and 138. Only the larger timing scatter reached the threshold (CE +0.05); removing it cost CE -0.09. Tempo 132 confirmed (126 and 138 within noise)."
+ },
+ {
+  "n": "5",
+  "log": "",
+  "what": "the hall: wet level, decay time, damping",
+  "verdict": "no variant better than +-0.03: hall left unchanged; not meaningful",
+  "detail": "Sweep 10 (5 variants on the whole piece). A smaller multi-tap reverb was also measured beforehand and rejected (reverberation time 0.5-0.7 s instead of 2.1 s)."
+ },
+ {
+  "n": "6",
+  "log": "allegro-it6",
+  "what": "composition: a new flute line above the recapitulated theme; tonic - dominant - tonic ending with a held final chord",
+  "verdict": "kept by craft: both models neutral (PQ +0.00, CE -0.02); not meaningful by the numbers",
+  "detail": "Sweep 11 (3 variants on the whole piece). The recapitulation repeated the opening theme literally; the flute line makes the return a variation instead (the brief asks to avoid excessive repetition). The ending had two tonic strokes; the classical close is tonic - dominant - tonic, with the last chord held and the ritardando on the dominant. Neither model reacts to such changes (all variants within +-0.02), so they were kept on musical grounds. Size: 2,629 -> 2,687 bytes, including the fix below. Together with this round, a defect found by reading the code was fixed (not counted as an iteration): a string player's random entry could fall up to 185 samples before the buffer being rendered; it happened 3 times in the piece and would have returned as a 4 ms blip 21.8 s later."
+ }
+]
